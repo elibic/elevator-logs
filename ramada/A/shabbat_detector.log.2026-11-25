@@ -1,0 +1,1307 @@
+2026-11-25 00:00:52 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-11-25 00:00:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-25 00:00:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-25 00:45:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 01:58:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 02:01:56 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-25 02:02:10 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-11-25 02:02:12 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-25 02:02:56 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-11-25 02:03:06 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-25 03:13:52 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-11-25 03:13:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-25 03:13:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-25 03:13:57 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-25 03:13:58 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+2026-11-25 03:13:58 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 3s
+2026-11-25 03:14:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-25 04:37:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 05:00:55 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-25 05:00:55 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-25 05:01:55 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-11-25 06:30:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 06:49:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 06:55:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-25 06:55:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-25 06:55:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-25 06:55:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-25 07:00:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 07:11:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 07:22:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 07:22:42 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-25 07:32:36 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 2187s, up_stops=['-2', '9', '10', '0', '-2', '10', '9', '2', '-2', '8', '0', '9', '1', '-2'], down_stops=['-2', '2', '0', '8', '0', '0', '-2', '-1', '0', '9', '11', '0', '9', '0', '0', '-1']
+2026-11-25 07:32:36 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 07:32:36 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '2', '8', '9']; עצירות לא חוקיות בירידה: ['2', '8']; קפיצות-אחורה (עלייה 8, ירידה 7); 9 חריגות טיימינג
+2026-11-25 07:33:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 07:37:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 07:37:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 325s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 07:43:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 275s, up_stops=[], down_stops=['9', '-1', '-2', '9', '11', '-1']
+2026-11-25 07:43:07 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 07:43:07 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 07:43:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 07:43:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - כיסוי קומות חלקי (עלייה 0%, ירידה 44%); 2 חריגות טיימינג
+2026-11-25 07:43:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 07:44:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 07:50:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 07:50:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 470s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 08:01:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 08:11:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 08:11:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 377s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-25 08:13:33 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 08:13:33 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 08:15:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 08:24:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 08:31:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 360s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 08:43:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 08:43:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 531s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 08:47:17 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 08:54:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:06:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:10:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1402s, up_stops=['-1', '0', '-2', '10', '-1', '0', '6', '-2', '-1', '0', '11', '10', '-1', '0', '-1', '0', '11'], down_stops=['11', '-1', '-2', '-1']
+2026-11-25 09:10:51 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 09:10:51 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '6']; כיסוי קומות חלקי (עלייה 100%, ירידה 33%); קפיצות-אחורה (עלייה 6, ירידה 1); חזרות על קומות (עלייה 11, ירידה 1); 4 חריגות טיימינג
+2026-11-25 09:12:21 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 09:17:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:28:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:32:10 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1261s, up_stops=['11'], down_stops=['-2', '2', '1', '-1', '-2', '6', '-2', '9', '5', '-2', '1', '9', '-2', '0', '-2']
+2026-11-25 09:32:10 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 09:32:10 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 09:32:10 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 09:32:10 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['2', '6']; כיסוי קומות חלקי (עלייה 0%, ירידה 67%); קפיצות-אחורה (עלייה 0, ירידה 6); 5 חריגות טיימינג
+2026-11-25 09:32:12 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 09:34:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 09:39:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:39:17 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 09:39:17 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 09:39:17 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 09:41:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 09:49:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 09:57:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 378s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 09:59:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 10:15:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 10:15:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 381s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 10:25:16 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 394s, up_stops=['-1', '2', '11'], down_stops=['-1', '5']
+2026-11-25 10:25:16 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 10:25:16 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '2']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 3 חריגות טיימינג
+2026-11-25 10:25:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 10:26:47 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 10:28:29 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 169s, up_stops=['-1', '11'], down_stops=['2', '-1']
+2026-11-25 10:28:29 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 10:28:29 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 10:28:30 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 10:28:30 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['2']; כיסוי קומות חלקי (עלייה 33%, ירידה 11%); 3 חריגות טיימינג
+2026-11-25 10:28:32 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 10:29:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 10:29:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 10:29:22 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 10:29:22 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 10:29:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 10:36:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 10:37:34 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 10:43:35 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 10:46:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 10:48:11 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 10:56:31 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 489s, up_stops=['-1', '6', '0', '6', '11'], down_stops=['10', '-1']
+2026-11-25 10:56:31 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 10:56:31 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '6']; עצירות לא חוקיות בירידה: ['10']; כיסוי קומות חלקי (עלייה 67%, ירידה 11%); 4 חריגות טיימינג
+2026-11-25 10:58:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 10:59:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 11:07:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 309s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 11:08:22 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 11:08:22 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 11:09:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-25 11:09:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 11:09:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 11:13:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-25 11:23:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 11:44:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 11:44:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1066s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 11:52:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 11:55:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 12:09:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 12:09:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 451s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 12:38:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 12:38:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1474s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-25 12:39:30 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-25 12:50:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 12:50:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 528s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 13:00:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 13:05:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 13:09:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 13:18:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 372s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 13:21:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 13:22:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 13:30:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 435s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 13:34:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 13:47:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 14:04:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 14:04:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 470s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 14:09:12 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 373s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 14:11:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 14:15:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 14:15:55 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 14:24:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 457s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 14:25:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 14:50:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 14:50:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1158s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 15:04:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 15:15:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 15:25:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 15:45:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 15:45:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 564s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 16:08:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 16:08:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 858s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 16:19:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 16:29:08 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 16:30:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 16:41:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 16:41:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 760s, up_stops=['-1', '0', '-1'], down_stops=['11', '0', '5', '-1']
+2026-11-25 16:41:48 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 16:41:48 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - כיסוי קומות חלקי (עלייה 67%, ירידה 44%); 1 חריגות טיימינג
+2026-11-25 16:43:49 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 16:44:21 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 16:44:21 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 16:44:21 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 16:44:53 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 16:49:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 377s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 16:49:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 17:02:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 17:02:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 730s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 17:13:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 17:14:14 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-25 17:27:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 17:27:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 394s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-25 17:45:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:05:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:09:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 18:16:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:19:22 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 606s, up_stops=['-1', '10', '11'], down_stops=['-1', '11', '-1']
+2026-11-25 18:19:22 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-25 18:19:22 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 3 חריגות טיימינג
+2026-11-25 18:21:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 18:25:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 368s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 18:26:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:34:34 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-25 18:34:34 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-25 18:35:05 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-25 18:36:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:43:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 415s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 18:46:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 18:58:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 19:06:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 301s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 19:12:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 19:28:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 19:39:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 19:39:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 305s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 19:49:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 19:50:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 20:06:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 20:06:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 667s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 20:14:15 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-25 21:35:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 21:35:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4826s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 21:48:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:01:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:12:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:22:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:34:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:45:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 22:51:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 351s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-25 22:57:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 23:09:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 23:43:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-25 23:43:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1996s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 01:12:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 01:12:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5106s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 01:21:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 445s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 01:23:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 01:34:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 04:58:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 06:16:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-26 06:17:35 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-11-26 06:29:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 06:48:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 07:00:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 07:02:09 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 07:11:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 07:11:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 355s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 07:21:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 07:44:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 07:54:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 07:57:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 08:08:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 08:08:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 523s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 08:18:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 08:29:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 08:42:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 08:52:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:05:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:16:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:23:01 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1846s, up_stops=['-2', '-1', '11'], down_stops=['-2', '8', '9', '-1', '11', '-1', '-2', '11', '10', '-1', '-2', '-1', '0', '9', '0', '-2', '-1', '11', '10', '-1']
+2026-11-26 09:23:01 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 09:23:01 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['10', '8']; קפיצות-אחורה (עלייה 0, ירידה 9); חזרות על קומות (עלייה 0, ירידה 13); 7 חריגות טיימינג
+2026-11-26 09:24:31 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:26:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:28:48 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 355s, up_stops=['9', '-1', '2', '11'], down_stops=['-1', '7', '10', '-1', '4']
+2026-11-26 09:28:48 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 09:28:48 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 09:28:49 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 09:28:49 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '2', '9']; עצירות לא חוקיות בירידה: ['10', '4']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 4 חריגות טיימינג
+2026-11-26 09:28:55 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:29:19 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:32:33 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 223s, up_stops=['-1', '11'], down_stops=['-1']
+2026-11-26 09:32:33 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 09:32:33 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 09:32:34 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 09:32:34 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 33%, ירידה 11%); 1 חריגות טיימינג
+2026-11-26 09:32:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:33:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:34:33 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 09:34:33 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 09:34:33 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 09:36:33 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:36:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:50:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 09:51:40 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1033s, up_stops=['-1', '2', '11'], down_stops=['-2', '11', '4', '1', '-2', '6', '4', '-2', '-1', '7', '-2']
+2026-11-26 09:51:40 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 09:51:40 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '2']; עצירות לא חוקיות בירידה: ['4', '6']; כיסוי קומות חלקי (עלייה 33%, ירידה 56%); 6 חריגות טיימינג
+2026-11-26 09:53:40 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:53:57 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 09:53:57 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 09:53:57 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 09:54:57 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 09:55:08 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 09:58:16 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 200s, up_stops=['-1', '3', '-1', '11'], down_stops=['-2']
+2026-11-26 09:58:16 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 09:58:16 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '3']; כיסוי קומות חלקי (עלייה 33%, ירידה 11%); 2 חריגות טיימינג
+2026-11-26 10:00:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 10:01:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 10:13:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 10:13:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 313s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 10:14:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 10:14:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 10:16:03 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 10:23:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 10:32:41 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1085s, up_stops=['-1', '11'], down_stops=['-1', '5', '-1', '10', '0', '-1', '-2', '4', '-1', '11', '1', '-1', '0', '-1']
+2026-11-26 10:32:41 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 10:32:41 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['10', '4']; כיסוי קומות חלקי (עלייה 33%, ירידה 67%); קפיצות-אחורה (עלייה 0, ירידה 5); 5 חריגות טיימינג
+2026-11-26 10:34:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 10:34:42 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 10:43:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 10:49:13 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1036s, up_stops=['10', '-1', '-2', '5', '2', '-1', '11'], down_stops=['10', '-1', '4', '5']
+2026-11-26 10:49:13 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 10:49:13 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 10:49:13 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 10:49:13 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '2', '5']; עצירות לא חוקיות בירידה: ['10', '4']; כיסוי קומות חלקי (עלייה 67%, ירידה 22%); 4 חריגות טיימינג
+2026-11-26 10:49:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 10:49:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 10:54:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:04:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:14:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 504s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 11:14:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:24:56 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 11:24:56 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 11:25:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:27:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 11:29:15 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 11:31:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 11:33:35 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 11:35:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:35:20 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 11:38:30 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 11:42:51 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 316s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 11:45:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 11:56:13 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 747s, up_stops=['-1', '11'], down_stops=['-1', '8', '-1', '11', '8', '-1']
+2026-11-26 11:56:13 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 11:56:13 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 3 חריגות טיימינג
+2026-11-26 11:57:44 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 11:58:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 12:06:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 482s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 12:11:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 12:12:17 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 12:12:17 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 12:13:47 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 12:18:18 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 385s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 12:21:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 12:35:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 12:35:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 830s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 12:41:53 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 310s, up_stops=['6', '11'], down_stops=['-1']
+2026-11-26 12:41:53 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 12:41:53 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '6']; כיסוי קומות חלקי (עלייה 0%, ירידה 11%); 1 חריגות טיימינג
+2026-11-26 12:43:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 12:43:37 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 12:43:37 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 12:43:39 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 12:45:08 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 12:46:32 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 12:58:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 12:58:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 820s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 13:01:45 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 13:04:28 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 13:13:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 13:13:07 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 399s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 13:32:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 13:32:39 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 833s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 13:42:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 13:56:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 13:56:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 343s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 13:57:32 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 14:07:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 14:07:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 537s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 14:11:21 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-26 14:19:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 14:19:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 402s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 14:32:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 14:36:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 14:48:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 14:48:14 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 728s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 14:56:34 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 476s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 14:58:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 15:09:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 15:09:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 485s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 15:27:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 15:27:18 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 719s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 15:37:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 15:37:33 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 15:40:13 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 15:43:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 15:44:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 15:49:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 15:49:24 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 16:00:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 366s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 16:03:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 16:06:40 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-26 16:07:42 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-26 16:08:21 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-26 16:12:26 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 761s, up_stops=['-1', '-1', '-1', '-1', '10', '-1'], down_stops=['11', '2', '6']
+2026-11-26 16:12:26 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 16:12:26 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10']; עצירות לא חוקיות בירידה: ['2', '6']; כיסוי קומות חלקי (עלייה 33%, ירידה 11%); 3 חריגות טיימינג
+2026-11-26 16:12:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 16:13:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 16:15:01 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-26 16:15:01 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 16:15:01 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 16:16:02 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 16:25:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 16:30:23 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-26 16:32:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1038s, up_stops=['-1', '4', '1', '0', '-1', '10', '8', '-1'], down_stops=['9', '0', '9', '8']
+2026-11-26 16:32:53 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 16:32:53 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '4', '8']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 67%, ירידה 22%); קפיצות-אחורה (עלייה 5, ירידה 1); 5 חריגות טיימינג
+2026-11-26 16:34:23 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 16:35:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 16:46:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 16:46:35 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 563s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 16:57:45 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 16:57:45 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 16:59:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 16:59:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 17:00:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 17:09:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 17:09:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 578s, up_stops=['-1', '5', '-1', '0'], down_stops=['-1', '6', '-1']
+2026-11-26 17:09:50 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 17:09:50 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['5']; עצירות לא חוקיות בירידה: ['6']; כיסוי קומות חלקי (עלייה 67%, ירידה 11%); 4 חריגות טיימינג
+2026-11-26 17:10:51 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 17:12:50 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 17:12:50 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 17:12:50 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 17:14:20 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 17:17:57 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 17:20:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 17:31:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 17:41:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 17:50:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 321s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 17:52:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 18:02:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 18:12:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 18:12:52 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 599s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 18:23:16 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 573s, up_stops=['-1', '4', '-1', '6', '-1', '10', '11'], down_stops=['10', '3', '-1']
+2026-11-26 18:23:16 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 18:23:16 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '4', '6']; עצירות לא חוקיות בירידה: ['10']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 6 חריגות טיימינג
+2026-11-26 18:23:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 18:25:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 18:39:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 18:39:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 741s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 18:51:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 19:07:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 19:09:52 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 19:09:52 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 19:10:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 19:18:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 19:20:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 577s, up_stops=['-1'], down_stops=['-1', '-2', '10', '11', '-1', '0', '1']
+2026-11-26 19:20:14 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 19:20:14 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בירידה: ['10']; כיסוי קומות חלקי (עלייה 33%, ירידה 56%); 5 חריגות טיימינג
+2026-11-26 19:21:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 19:27:15 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 494s, up_stops=['-2', '9'], down_stops=['2']
+2026-11-26 19:27:15 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 19:27:15 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 19:27:16 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 19:27:16 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['9']; עצירות לא חוקיות בירידה: ['2']; כיסוי קומות חלקי (עלייה 33%, ירידה 0%); 1 חריגות טיימינג
+2026-11-26 19:27:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 19:28:46 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 19:31:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 19:32:47 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 19:32:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 19:32:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 19:33:47 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 19:42:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 19:50:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 19:54:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:04:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:13:14 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1431s, up_stops=['-2', '-1', '10', '1', '-1', '9', '-2', '9', '3', '-1', '-2', '3', '4', '11'], down_stops=['8', '-1', '8', '-1', '4', '5', '11', '-1']
+2026-11-26 20:13:14 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-26 20:13:14 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '11', '3', '4', '9']; עצירות לא חוקיות בירידה: ['4', '8']; כיסוי קומות חלקי (עלייה 67%, ירידה 33%); קפיצות-אחורה (עלייה 6, ירידה 4); 10 חריגות טיימינג
+2026-11-26 20:13:44 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 20:14:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:23:21 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-26 20:23:21 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-26 20:23:21 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-26 20:25:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-26 20:31:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:31:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 531s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 20:42:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:42:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 622s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 20:56:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 20:56:52 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 505s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 21:08:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 21:23:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 21:23:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 709s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-26 21:30:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 371s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 21:50:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 21:50:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1040s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 22:00:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 22:22:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 22:22:17 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 756s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 22:32:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 22:32:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 481s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-26 23:48:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-26 23:58:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 00:30:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 00:43:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 00:55:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 00:59:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-27 02:02:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 02:02:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3909s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 02:20:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 02:20:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 900s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 03:03:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 06:18:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 06:18:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 11158s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 06:27:21 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 416s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 06:28:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 06:45:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:02:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:02:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 479s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 07:08:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 491s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 07:14:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:24:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:30:40 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 744s, up_stops=['-2', '11'], down_stops=['8', '0', '11', '-2', '8', '0', '2', '0', '-1', '0', '9']
+2026-11-27 07:30:40 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 07:30:40 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['2', '8']; כיסוי קומות חלקי (עלייה 33%, ירידה 56%); קפיצות-אחורה (עלייה 0, ירידה 5); 5 חריגות טיימינג
+2026-11-27 07:32:40 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 07:35:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:37:26 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 379s, up_stops=['-2', '9', '11'], down_stops=['0', '-1', '1', '-1']
+2026-11-27 07:37:26 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 07:37:26 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 07:37:26 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 07:37:26 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '9']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 4 חריגות טיימינג
+2026-11-27 07:37:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 07:37:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 07:44:48 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 07:44:48 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 07:44:48 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 07:45:48 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 07:46:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 07:47:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 07:50:17 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 07:56:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 08:02:43 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 737s, up_stops=['-2', '11'], down_stops=['-1', '-2', '10', '11', '-1', '8', '-2', '-1', '-2', '9', '11', '10', '-1']
+2026-11-27 08:02:43 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 08:02:43 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['10', '8']; כיסוי קומות חלקי (עלייה 33%, ירידה 44%); קפיצות-אחורה (עלייה 0, ירידה 6); 2 חריגות טיימינג
+2026-11-27 08:04:13 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 08:05:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 08:05:22 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 08:05:22 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 08:07:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 08:08:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 08:10:59 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 08:14:57 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 08:18:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 08:19:46 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 08:28:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 08:34:37 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-27 08:38:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 08:39:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1272s, up_stops=['3', '-2', '-1', '1', '9', '11', '1', '0', '-2', '-1', '0', '1'], down_stops=['9', '-1', '8', '-2', '-1', '-2', '11', '8', '-2']
+2026-11-27 08:39:47 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 08:39:47 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '11', '3', '9']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 100%, ירידה 44%); 7 חריגות טיימינג
+2026-11-27 08:40:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 08:48:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:00:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:00:21 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 349s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-27 09:01:06 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 09:01:06 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 09:03:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:07:38 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 308s, up_stops=['11'], down_stops=['-1']
+2026-11-27 09:07:38 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 09:07:38 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 11%); 1 חריגות טיימינג
+2026-11-27 09:08:08 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:11:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:21:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:32:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:33:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1658s, up_stops=['3', '-1', '-2', '8', '11', '3', '4', '-2', '10', '-1', '-2', '-1', '11', '10', '-1', '4', '-2', '-1', '11'], down_stops=['1', '-1', '-2', '11', '-2', '-1', '3', '4', '3', '10', '11', '-1']
+2026-11-27 09:33:51 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 09:33:51 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 09:33:51 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 09:33:51 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '3', '4', '8']; עצירות לא חוקיות בירידה: ['10', '4']; קפיצות-אחורה (עלייה 9, ירידה 6); חזרות על קומות (עלייה 12, ירידה 5); 6 חריגות טיימינג
+2026-11-27 09:33:53 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:35:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:37:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 09:37:31 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 09:37:31 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 09:38:31 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:44:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:45:57 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 576s, up_stops=['-2', '11'], down_stops=['10', '-1', '-2', '6']
+2026-11-27 09:45:57 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 09:45:57 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['10', '6']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 4 חריגות טיימינג
+2026-11-27 09:47:57 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:50:18 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 264s, up_stops=['-1', '-2', '10', '11'], down_stops=['-1']
+2026-11-27 09:50:18 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 09:50:18 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 09:50:18 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 09:50:18 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11']; כיסוי קומות חלקי (עלייה 67%, ירידה 11%); 3 חריגות טיימינג
+2026-11-27 09:50:19 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:50:49 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:52:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 09:53:14 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 09:53:14 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 09:53:14 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 09:54:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 09:55:14 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 09:59:30 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-27 10:01:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 388s, up_stops=['-2', '3'], down_stops=['-2', '10', '4', '-1']
+2026-11-27 10:01:06 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 10:01:06 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['3']; עצירות לא חוקיות בירידה: ['10', '4']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 4 חריגות טיימינג
+2026-11-27 10:01:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 10:02:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 10:04:33 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 10:04:33 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 10:04:33 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 10:05:03 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 10:05:28 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 10:12:17 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 10:12:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 10:19:41 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 459s, up_stops=['-2', '-1', '3', '4', '-1', '1', '-1'], down_stops=[]
+2026-11-27 10:19:41 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-27 10:19:41 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '3', '4']; כיסוי קומות חלקי (עלייה 67%, ירידה 0%); 4 חריגות טיימינג
+2026-11-27 10:20:41 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 10:22:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 10:22:12 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-27 10:22:12 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-27 10:23:42 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-27 10:26:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 10:30:43 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 10:36:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 10:49:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:00:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:00:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 619s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-27 11:09:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-27 11:11:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:21:21 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 550s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 11:25:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:35:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:49:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 11:49:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 427s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 12:00:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 12:01:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-27 12:13:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 12:13:34 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 797s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-27 12:25:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 12:36:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 12:36:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 438s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-27 12:43:44 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
+2026-11-27 12:43:45 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:43:48 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
+2026-11-27 12:43:48 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-11-27 12:43:49 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:43:57 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:43:59 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
+2026-11-27 12:44:00 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:44:00 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:00 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 4s
+2026-11-27 12:44:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:44:04 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:44:09 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:12 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:44:15 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:15 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 8s
+2026-11-27 12:44:16 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:44:23 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:44:25 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:28 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:30 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:44:34 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:34 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 12s
+2026-11-27 12:44:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:44:40 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:46 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:44:49 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:44:55 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:44:55 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 27s
+2026-11-27 12:45:01 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:45:13 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:45:18 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:45:23 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:45:23 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:45:29 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:45:32 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:45:32 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 52s
+2026-11-27 12:46:03 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:46:05 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:46:15 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:46:15 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:46:25 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:46:37 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:46:37 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 50s
+2026-11-27 12:46:50 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:46:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:47:01 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:47:01 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:47:27 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:47:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 12:47:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-11-27 12:47:46 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-11-27 12:48:39 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
+2026-11-27 12:48:39 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-11-27 12:48:40 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:48:55 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='ramada-elev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'ramada-elev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 12:48:55 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 3s
+2026-11-27 12:48:58 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-11-27 12:48:59 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-11-27 13:05:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 13:05:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:05:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:05:54 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:05:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:05:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:06:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:06:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:07:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:08:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:13:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:14:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:14:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:18:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-27 13:19:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:19:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:19:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:20:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:20:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:20:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-27 13:20:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 12:52:05 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 12:58:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 12:58:05 [INFO] detector: AutoLearner: suggestion from 5068 cycles (consistency=0.97, cv=0.107)
+2026-11-28 12:58:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 12:58:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:00:05 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:05:45 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:05:46 [INFO] detector: AutoLearner: suggestion from 5069 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:05:46 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:08:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:08:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:14:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 526s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:14:29 [INFO] detector: AutoLearner: suggestion from 5070 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:14:31 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:16:30 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:18:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:24:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 575s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:24:07 [INFO] detector: AutoLearner: suggestion from 5071 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:24:08 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:24:38 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:28:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:32:37 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 488s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:32:37 [INFO] detector: AutoLearner: suggestion from 5072 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:32:39 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:33:08 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:39:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:40:16 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 483s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:40:16 [INFO] detector: AutoLearner: suggestion from 5073 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:40:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:41:17 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:48:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:48:47 [INFO] detector: AutoLearner: suggestion from 5074 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:48:49 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:49:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:49:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:57:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 524s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 13:57:07 [INFO] detector: AutoLearner: suggestion from 5075 cycles (consistency=0.97, cv=0.107)
+2026-11-28 13:57:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 13:59:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 13:59:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:05:34 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 483s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:05:35 [INFO] detector: AutoLearner: suggestion from 5076 cycles (consistency=0.97, cv=0.107)
+2026-11-28 14:05:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:07:35 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:09:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 14:13:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 482s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:13:13 [INFO] detector: AutoLearner: suggestion from 5077 cycles (consistency=0.97, cv=0.107)
+2026-11-28 14:13:13 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:15:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:19:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 14:21:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:21:41 [INFO] detector: AutoLearner: suggestion from 5078 cycles (consistency=0.97, cv=0.107)
+2026-11-28 14:21:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:23:41 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:29:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 14:34:40 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 14:37:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 972s, up_stops=['-2', '-1', '0', '11', '9', '7', '5', '3', '1', '0', '-1', '-2', '-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:39:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 14:39:20 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:45:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 482s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:45:29 [INFO] detector: AutoLearner: suggestion from 5079 cycles (consistency=0.97, cv=0.107)
+2026-11-28 14:45:31 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:47:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:49:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 14:53:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 14:53:33 [INFO] detector: AutoLearner: suggestion from 5080 cycles (consistency=0.97, cv=0.107)
+2026-11-28 14:53:35 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:55:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 14:59:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:05:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 711s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:05:50 [INFO] detector: AutoLearner: suggestion from 5081 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:05:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:06:21 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:09:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:13:46 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 500s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:13:46 [INFO] detector: AutoLearner: suggestion from 5082 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:13:47 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:14:17 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:19:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:21:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 492s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:21:56 [INFO] detector: AutoLearner: suggestion from 5083 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:21:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:22:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:29:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:30:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 483s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:30:25 [INFO] detector: AutoLearner: suggestion from 5084 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:30:27 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:30:55 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:38:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:38:31 [INFO] detector: AutoLearner: suggestion from 5085 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:38:32 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:39:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:39:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:46:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 489s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:46:12 [INFO] detector: AutoLearner: suggestion from 5086 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:46:14 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:47:12 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:49:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 15:54:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 15:54:44 [INFO] detector: AutoLearner: suggestion from 5087 cycles (consistency=0.97, cv=0.111)
+2026-11-28 15:54:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:57:14 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 15:59:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:02:25 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:02:25 [INFO] detector: AutoLearner: suggestion from 5088 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:02:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:03:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:09:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:16:21 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 16:18:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 973s, up_stops=['-2', '-1', '0', '11', '9', '7', '5', '3', '1', '0', '-1', '-2', '-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:19:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:20:40 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:26:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:26:45 [INFO] detector: AutoLearner: suggestion from 5089 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:26:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:28:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:29:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:35:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:35:14 [INFO] detector: AutoLearner: suggestion from 5090 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:35:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:37:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:39:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:43:21 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:43:21 [INFO] detector: AutoLearner: suggestion from 5091 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:43:23 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:45:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:49:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 16:51:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 489s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:51:03 [INFO] detector: AutoLearner: suggestion from 5092 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:51:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:51:33 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:59:09 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 16:59:10 [INFO] detector: AutoLearner: suggestion from 5093 cycles (consistency=0.97, cv=0.111)
+2026-11-28 16:59:14 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 16:59:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:01:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:07:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 17:07:14 [INFO] detector: AutoLearner: suggestion from 5094 cycles (consistency=0.97, cv=0.111)
+2026-11-28 17:07:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:09:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:09:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:15:19 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 17:15:19 [INFO] detector: AutoLearner: suggestion from 5095 cycles (consistency=0.97, cv=0.111)
+2026-11-28 17:15:21 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:17:50 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:19:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:24:33 [INFO] shabbat_detector.fsm: [A] DetectorState.SHABBAT → DetectorState.CANDIDATE_EXIT
+2026-11-28 17:24:33 [INFO] detector: SHABBAT TRANSITION SHABBAT -> CANDIDATE_EXIT | סיבה: 2 חריגות תוך 10 דקות - ממתין לאישור יציאה
+2026-11-28 17:25:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:27:34 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 700s, up_stops=['-2', '-1', '0', '1', '-1', '1', '2', '3', '8', '1', '4', '5', '6', '7', '8', '9'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-11-28 17:29:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:29:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:35:21 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_EXIT → DetectorState.NORMAL
+2026-11-28 17:35:21 [INFO] detector: Watchdog: CANDIDATE_EXIT timeout expired
+2026-11-28 17:35:21 [INFO] detector: SHABBAT TRANSITION CANDIDATE_EXIT -> NORMAL | סיבה: יציאה ממצב שבת - פסק זמן ב-CANDIDATE_EXIT
+2026-11-28 17:36:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR', 'SHABBAT_ACTIVE'])
+2026-11-28 17:40:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:42:00 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed BOTTOM-terminal read): 910s, up_stops=['3', '-1', '11', '-1', '4', '11', '-1', '0', '8', '11', '1', '-1', '2', '3', '-1', '3', '10'], down_stops=['8', '6', '5', '1', '-1', '0', '1', '2', '-1', '2', '3', '6', '1', '-1', '-2']
+2026-11-28 17:42:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 17:42:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 17:42:00 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 17:42:00 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '11', '2', '3', '4', '8']; עצירות לא חוקיות בירידה: ['2', '6', '8']; קפיצות-אחורה (עלייה 6, ירידה 6); 9 חריגות טיימינג
+2026-11-28 17:42:00 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:44:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 17:50:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 17:52:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-28 17:52:52 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 17:52:52 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 17:53:22 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:00:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:08:13 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 927s, up_stops=['-1', '2', '5', '7', '3', '-1', '5', '7', '5', '-1', '1', '3', '1', '-1', '5', '6', '8', '1', '-1', '2', '0', '-1', '11', '3', '-1', '6', '3', '0', '-1'], down_stops=['3', '-1', '-2']
+2026-11-28 18:08:13 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 18:08:13 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '11', '2', '3', '5', '6', '7', '8']; כיסוי קומות חלקי (עלייה 67%, ירידה 33%); קפיצות-אחורה (עלייה 15, ירידה 0); חזרות על קומות (עלייה 19, ירידה 0); 7 חריגות טיימינג
+2026-11-28 18:09:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:11:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:13:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-28 18:13:16 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 18:13:16 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 18:14:46 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:21:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:23:18 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed BOTTOM-terminal read): 623s, up_stops=['2', '-1'], down_stops=['2', '-1', '3', '4', '-1', '6', '-1', '5', '6', '4', '-1', '-2']
+2026-11-28 18:23:18 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 18:23:18 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['2']; עצירות לא חוקיות בירידה: ['2', '4', '6']; כיסוי קומות חלקי (עלייה 33%, ירידה 44%); קפיצות-אחורה (עלייה 1, ירידה 5); 5 חריגות טיימינג
+2026-11-28 18:24:49 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:29:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 389s, up_stops=['2', '1', '-1'], down_stops=['8', '3', '1', '-1', '6', '7', '1', '-1']
+2026-11-28 18:29:58 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 18:29:58 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 18:29:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 18:29:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '2']; עצירות לא חוקיות בירידה: ['6', '8']; כיסוי קומות חלקי (עלייה 33%, ירידה 44%); 5 חריגות טיימינג
+2026-11-28 18:30:00 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:30:29 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:31:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:37:45 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-28 18:37:45 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 18:37:45 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 18:38:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 18:42:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:45:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-28 18:52:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 18:57:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 716s, up_stops=['5', '8', '-2', '3', '-1', '11', '1', '-1', '2', '-1'], down_stops=['6', '-1', '-2', '4', '-1']
+2026-11-28 18:57:32 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 18:57:32 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '11', '2', '3', '5', '8']; עצירות לא חוקיות בירידה: ['4', '6']; כיסוי קומות חלקי (עלייה 67%, ירידה 22%); קפיצות-אחורה (עלייה 5, ירידה 1); 8 חריגות טיימינג
+2026-11-28 18:59:33 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 19:03:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-11-28 19:03:56 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 19:03:56 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 19:04:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 19:04:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 19:14:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 19:14:45 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 780s, up_stops=['-1', '1', '-2', '-1', '1', '10', '5'], down_stops=['8', '1', '0', '-1', '-2', '8', '-1']
+2026-11-28 19:14:45 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 19:14:45 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '5']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 67%, ירידה 44%); 5 חריגות טיימינג
+2026-11-28 19:15:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 19:22:14 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed BOTTOM-terminal read): 468s, up_stops=['10', '8', '-1', '7', '-1', '11'], down_stops=['-1', '3', '4', '-1', '-2']
+2026-11-28 19:22:14 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-28 19:22:14 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-28 19:22:14 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-28 19:22:14 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '7', '8']; עצירות לא חוקיות בירידה: ['4']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 5 חריגות טיימינג
+2026-11-28 19:22:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 19:24:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 19:24:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-28 19:28:51 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 19:37:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 19:49:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 19:49:29 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 19:50:16 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 19:54:26 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-28 19:58:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 20:08:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 20:22:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 20:22:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 563s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-28 20:50:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 21:17:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 21:47:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 21:47:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:47:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:49:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:49:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:49:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:49:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:52:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:53:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:53:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:57:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 21:57:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:57:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:57:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:57:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:57:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 21:58:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:02:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:02:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:02:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:02:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:02:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:03:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:03:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:04:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:04:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:04:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:04:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:05:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:18:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 22:18:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:18:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:18:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:18:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:18:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:20:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-28 22:32:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-28 22:32:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:03:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 13:03:22 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 609s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-29 13:07:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-29 13:16:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 13:16:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 539s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-29 13:30:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 13:48:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 13:48:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 976s - resetting cycle (was in _Phase.LEG_TWO)
+2026-11-29 13:48:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:48:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:48:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:48:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:48:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:48:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:51:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:51:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:53:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 13:58:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 13:58:39 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 383s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-29 13:58:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:05:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:05:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:05:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:05:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:05:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:06:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:06:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:17:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 14:17:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:17:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:17:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:17:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:17:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:18:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:23:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:24:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:26:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:29:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 14:29:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:31:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-29 14:31:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:32:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:41:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 14:41:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 571s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-29 14:41:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:41:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:41:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:41:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:41:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:42:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:42:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:52:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-29 14:52:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-29 14:52:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 12:58:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:06:27 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 13:07:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:08:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 13:13:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 13:18:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 13:18:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:20:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 13:28:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:38:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:49:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 13:57:39 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 2206s, up_stops=['-2', '3', '8', '1', '0', '-1', '-2', '0', '1', '-1', '11'], down_stops=['-1', '-2', '-1', '0', '2', '5', '-2', '-1', '0', '-1', '1', '-1', '0', '-1', '0', '-1', '0', '1', '-1', '0', '-1', '8', '-1', '11', '8', '-1', '0', '-1', '0', '-1', '0', '-1', '3', '-1']
+2026-11-30 13:57:39 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-30 13:57:39 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '11', '3', '8']; עצירות לא חוקיות בירידה: ['2', '8']; קפיצות-אחורה (עלייה 5, ירידה 18); חזרות על קומות (עלייה 4, ירידה 25); 7 חריגות טיימינג
+2026-11-30 13:59:09 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 14:01:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 14:01:39 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 253s, up_stops=['11'], down_stops=['0', '-1']
+2026-11-30 14:01:39 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-30 14:01:39 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-30 14:01:39 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-30 14:01:39 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 22%); 2 חריגות טיימינג
+2026-11-30 14:01:41 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 14:02:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 14:03:03 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 14:03:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-30 14:03:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-30 14:03:38 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 14:16:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 14:16:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 752s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 14:41:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 14:59:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 14:59:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 473s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 15:15:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 15:15:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 475s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 15:17:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 15:17:33 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 15:26:44 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 15:26:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 15:37:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 15:37:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 15:46:50 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 15:46:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 15:59:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 15:59:12 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 525s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 16:11:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 16:23:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 16:37:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 16:46:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 368s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 16:49:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 16:50:57 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 16:53:30 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 17:00:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 17:00:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 565s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 17:06:45 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 17:16:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 17:16:22 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 558s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 17:29:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 17:39:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 17:42:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:42:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:42:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:42:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:44:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:45:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:45:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:46:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:46:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:46:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:46:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:47:09 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 17:47:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:47:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:47:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:47:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:47:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:48:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:48:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:48:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:48:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:48:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-11-30 17:59:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:06:12 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-30 18:09:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:11:10 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1115s, up_stops=['-1', '3', '6', '7', '-1', '1', '7', '8', '-1', '0', '6', '7', '-1', '5', '9'], down_stops=['0', '7', '-1', '5', '11', '1', '-1', '5', '6', '9', '-1', '5', '6', '0', '7', '1', '-1', '9', '-1', '-1']
+2026-11-30 18:11:10 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-30 18:11:10 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '3', '5', '6', '7', '8', '9']; עצירות לא חוקיות בירידה: ['6']; קפיצות-אחורה (עלייה 3, ירידה 10); חזרות על קומות (עלייה 6, ירידה 12); 8 חריגות טיימינג
+2026-11-30 18:12:11 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 18:13:05 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 18:13:05 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-30 18:13:05 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-30 18:15:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 18:20:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:29:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:34:38 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 1299s, up_stops=['-1', '3', '9'], down_stops=['11', '7', '-1', '3', '5', '7', '6', '-2', '-1', '5', '6', '7', '-1', '5', '6', '7', '1', '0', '-1', '7', '9', '0', '-1', '5', '-1', '6', '7', '9', '-1', '5', '6', '9', '-1', '9', '7', '-1', '9', '5', '0', '-1', '6', '9', '0']
+2026-11-30 18:34:38 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-30 18:34:38 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['3', '9']; עצירות לא חוקיות בירידה: ['6']; כיסוי קומות חלקי (עלייה 33%, ירידה 100%); קפיצות-אחורה (עלייה 0, ירידה 23); חזרות על קומות (עלייה 0, ירידה 33); 7 חריגות טיימינג
+2026-11-30 18:35:38 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 18:37:47 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 18:37:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-30 18:37:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-30 18:38:19 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 18:40:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:50:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 18:54:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 19:00:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 19:01:19 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 19:10:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 19:21:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 19:31:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 19:35:24 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 19:41:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 19:44:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 519s, up_stops=['-1', '7', '5', '-1', '5', '-1'], down_stops=['5', '-1', '6', '7', '8', '-1']
+2026-11-30 19:44:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-11-30 19:44:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['5', '7']; עצירות לא חוקיות בירידה: ['6', '8']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 5 חריגות טיימינג
+2026-11-30 19:44:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 19:44:52 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-11-30 19:44:52 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-11-30 19:44:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 19:45:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-11-30 19:49:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 19:51:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 20:01:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 20:13:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 20:18:51 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 20:24:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 20:24:30 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 20:25:46 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-11-30 20:31:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 326s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 20:36:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 20:47:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 21:00:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 21:14:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 21:26:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 21:34:25 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 316s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 21:37:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 21:47:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 22:04:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 22:04:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1009s - resetting cycle (was in _Phase.LEG_ONE)
+2026-11-30 22:18:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 22:42:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 22:53:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:02:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:11:31 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-11-30 23:13:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:23:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:36:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:52:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-11-30 23:52:09 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 919s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-01 00:01:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:02:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:02:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:05:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 00:05:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 00:15:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:15:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:27:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 00:27:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:27:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:29:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 00:47:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:47:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:48:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:48:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:48:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:48:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:48:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:49:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 00:49:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:03:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 01:03:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 845s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 01:03:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:03:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:03:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:03:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:03:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:05:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:05:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:05:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:06:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:06:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 01:06:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 12:52:45 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 12:56:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 12:56:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 13:14:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 13:14:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1049s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 13:32:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 13:48:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 13:48:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 592s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 13:52:53 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 13:57:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 14:01:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 14:12:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 14:12:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 897s, up_stops=['-1'], down_stops=['9', '0', '-1', '0', '-1', '8']
+2026-12-01 14:12:35 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-01 14:12:35 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 4 חריגות טיימינג
+2026-12-01 14:14:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-01 14:20:49 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 485s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 14:28:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 14:36:08 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-01 14:36:08 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-01 14:36:39 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-01 14:44:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 14:44:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 560s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 14:46:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 14:49:11 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 14:55:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 14:55:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 320s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 15:04:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 15:22:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 15:22:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 708s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 15:38:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 15:38:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 786s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 15:49:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 15:49:52 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 348s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 16:00:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 16:14:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 16:14:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 444s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 16:23:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 519s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 16:24:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 16:34:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 16:47:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 16:53:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 305s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-01 16:59:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 17:08:40 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-01 17:20:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 17:20:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 839s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 17:29:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 356s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-01 17:39:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 17:42:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:43:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:43:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:44:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:44:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:44:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:44:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:44:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 17:46:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 18:00:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-01 18:00:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 18:00:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 18:00:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 18:00:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-01 18:00:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-
