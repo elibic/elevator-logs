@@ -1,87 +1,115 @@
-2026-12-02 00:25:46 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-02 00:54:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 00:54:21 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 11619s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 06:25:47 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-02 08:00:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 08:00:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 25079s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 08:05:08 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 08:24:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 08:24:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1141s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 08:28:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 08:36:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 08:37:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 08:40:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 08:47:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 320s, up_stops=[], down_stops=[]
-2026-12-02 08:47:29 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-02 08:47:29 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-02 09:02:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 09:02:25 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1013s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 09:57:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 09:57:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3241s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 09:59:18 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-02 09:59:18 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-02 10:13:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 10:13:51 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 991s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 10:16:49 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 10:34:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 10:34:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1197s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 10:37:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 12:20:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 12:20:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6281s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 12:21:48 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 12:25:48 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-02 13:40:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 13:40:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4741s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 13:57:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 13:57:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 977s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 14:05:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 491s, up_stops=[], down_stops=[]
-2026-12-02 14:05:35 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-02 14:05:35 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-02 14:12:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 14:24:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 14:24:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 718s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 14:27:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 137s, up_stops=[], down_stops=[]
-2026-12-02 14:27:40 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-02 14:27:40 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-02 14:27:40 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-02 14:27:40 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-02 14:53:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 14:53:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1530s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 15:03:17 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 514s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 15:04:17 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-02 15:04:17 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-02 15:59:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 15:59:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3346s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 16:01:32 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-02 18:25:49 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-02 19:31:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 19:31:22 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 12675s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-02 19:41:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 20:03:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 20:03:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1268s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-02 22:25:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-02 22:25:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 8516s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 00:24:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 00:24:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7165s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 00:25:51 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-03 02:02:02 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-03 02:02:19 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-03 02:02:21 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-03 02:02:36 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-03 02:04:06 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-03 06:25:52 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-03 07:05:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 08:27:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 08:27:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4840s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 08:36:01 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-03 08:47:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 08:47:09 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 725s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 09:15:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 09:15:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1659s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 10:52:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 10:52:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5810s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 10:56:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-03 11:15:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796393700.0 havdalah=1796484300.0
-2026-12-03 11:15:34 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1222s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-03 11:17:55 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-03 11:24:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 490s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 02:05:59 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-09 02:06:04 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+2026-12-09 02:06:07 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-09 02:06:38 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-09 02:36:17 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-09 02:36:47 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-09 03:25:48 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-09 03:25:53 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+2026-12-09 03:25:55 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-09 03:26:26 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-09 04:49:59 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-09 05:49:14 [WARNING] shabbat_detector.firebase_client: Elevator stream error: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-09 05:49:14 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-09 05:49:16 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-09 07:56:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 07:56:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 40694s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 08:08:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 08:08:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 688s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 08:39:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 08:39:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1883s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 08:58:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 08:58:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1134s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 09:15:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 09:15:09 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 920s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 09:31:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 09:31:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 928s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 09:58:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 09:58:01 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1558s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 10:07:21 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 10:13:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 10:13:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 514s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 10:16:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 10:25:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 10:25:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 620s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 10:50:00 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-09 11:28:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 11:28:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3794s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 11:32:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 11:41:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 11:41:14 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 585s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 11:44:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 11:50:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 13:57:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 13:57:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7724s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 14:05:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 14:07:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 14:21:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 14:21:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 899s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 14:50:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 14:50:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1478s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-09 15:21:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 15:21:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1767s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 15:31:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 538s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 15:31:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 15:44:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 15:44:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 678s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-09 15:51:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 16:42:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 16:42:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2933s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 16:50:01 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-09 17:31:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 17:31:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2828s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 18:25:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 18:25:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3186s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 18:41:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 18:41:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 863s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 18:52:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 18:52:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 658s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 18:56:07 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-09 19:44:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 19:44:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2700s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 21:15:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 21:15:32 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5370s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-09 22:50:03 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-09 22:50:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-09 22:50:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5628s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 01:15:08 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-12-10 01:15:09 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-10 01:15:14 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+2026-12-10 01:15:14 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 3s
+2026-12-10 01:15:17 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-10 04:50:04 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-10 06:55:13 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 6s
+2026-12-10 06:55:20 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-10 07:02:52 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-10 07:03:22 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-10 07:04:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 07:04:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 29456s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 07:43:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 07:43:42 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2358s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 07:46:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 08:00:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 08:00:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 977s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 08:12:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 08:12:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 637s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 08:15:28 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 08:51:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 08:51:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2152s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 08:58:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 09:13:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 09:13:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 900s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 09:15:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 09:43:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 09:43:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1766s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 09:45:54 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 10:09:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 10:09:29 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1301s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 10:14:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-10 10:50:05 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-10 10:51:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 10:51:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2252s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 11:03:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 11:03:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 608s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-10 11:13:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1796998500.0 havdalah=1797089160.0
+2026-12-10 11:13:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 531s - resetting cycle (was in _Phase.LEG_ONE)
