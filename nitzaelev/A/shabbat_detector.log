@@ -1,230 +1,118 @@
-2026-12-16 00:56:23 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
-2026-12-16 00:56:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 00:56:29 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
-2026-12-16 00:56:29 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-16 00:56:31 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 04:51:52 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-16 06:47:44 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 06:49:14 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 08:20:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 08:20:35 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 33034s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 08:26:51 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-16 08:35:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 08:35:55 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 628s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 08:38:57 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 158s, up_stops=['6'], down_stops=[]
-2026-12-16 08:38:57 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 08:38:57 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['6']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
-2026-12-16 08:58:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 08:58:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1196s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 09:07:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 563s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 09:10:11 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 09:10:11 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 09:19:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 09:19:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 690s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 09:22:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-16 10:28:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 10:28:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4094s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 10:49:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 10:49:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1239s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 10:51:53 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-16 10:54:45 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:54:47 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 10:54:51 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:54:51 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-16 10:54:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 10:55:00 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:55:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 10:55:07 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:10 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 10:55:11 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:13 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:13 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-16 10:55:14 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 10:55:14 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 10:55:15 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:15 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 8s
-2026-12-16 10:55:15 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:19 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 10:55:19 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /settings.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:20 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 10:55:21 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:23 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 10:55:23 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevators/A.json (Caused by NameResolutionError("HTTPSConnection(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Failed to resolve 'nitzaelev-default-rtdb.europe-west1.firebasedatabase.app' ([Errno -3] Temporary failure in name resolution)"))
-2026-12-16 10:55:23 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 16s
-2026-12-16 10:55:29 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 10:55:32 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 10:55:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 10:56:29 [WARNING] shabbat_detector.firebase_client: Background stream error (/settings.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:56:33 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:56:39 [WARNING] shabbat_detector.firebase_client: Elevator stream error: HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Read timed out.
-2026-12-16 10:56:39 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 23s
-2026-12-16 10:56:54 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 10:56:58 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 10:57:02 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 10:57:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 182s, up_stops=[], down_stops=[]
-2026-12-16 10:57:32 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 10:57:32 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 10:58:25 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 11:13:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 11:13:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1237s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 11:35:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 11:35:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1270s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 11:36:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-16 11:36:31 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 11:36:31 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 11:44:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 485s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 11:45:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 11:45:46 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 70s, up_stops=[], down_stops=[]
-2026-12-16 11:45:46 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 11:45:46 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 11:47:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 114s, up_stops=[], down_stops=[]
-2026-12-16 11:47:53 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 11:47:53 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 11:47:53 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 11:47:53 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 11:51:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 213s, up_stops=[], down_stops=[]
-2026-12-16 11:51:43 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 11:51:43 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 11:51:43 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 11:51:43 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 11:58:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 11:58:42 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 472s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 12:16:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 12:16:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1078s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 12:30:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 12:30:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 770s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 12:35:37 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 290s, up_stops=[], down_stops=[]
-2026-12-16 12:35:37 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 12:35:37 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 12:35:37 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 12:35:37 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 12:39:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 261s, up_stops=[], down_stops=[]
-2026-12-16 12:39:50 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 12:39:50 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 12:39:50 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 12:39:50 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 12:40:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 12:45:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 337s, up_stops=[], down_stops=[]
-2026-12-16 12:45:59 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 12:45:59 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 12:45:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 12:45:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 13:32:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 13:32:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2832s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 13:38:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 307s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
-2026-12-16 13:38:49 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 13:38:49 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 13:44:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 13:44:51 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 447s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 13:47:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-16 14:01:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 14:01:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 933s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 14:07:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 309s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
-2026-12-16 15:59:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 15:59:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6788s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 16:01:20 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 81s, up_stops=[], down_stops=[]
-2026-12-16 16:01:20 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 16:01:20 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 16:03:34 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 104s, up_stops=[], down_stops=[]
-2026-12-16 16:03:34 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 16:03:34 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 16:03:34 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 16:03:34 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 16:43:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 16:43:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2035s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 16:45:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 79s, up_stops=[], down_stops=[]
-2026-12-16 16:45:42 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 16:45:42 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 16:45:42 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 16:45:42 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 16:51:54 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-16 18:06:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 18:06:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4873s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 18:10:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 224s, up_stops=[], down_stops=[]
-2026-12-16 18:10:07 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 18:10:07 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 18:10:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 18:10:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 18:31:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 18:31:17 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1242s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-16 18:34:14 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-16 18:34:14 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 18:34:14 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 19:00:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 19:00:25 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1686s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 20:12:16 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-16 20:12:18 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 20:52:31 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 4s
-2026-12-16 20:52:32 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 20:52:33 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 20:52:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 20:52:37 [WARNING] shabbat_detector.firebase_client: Background stream error (/elevator_configs/A.json): HTTPSConnectionPool(host='nitzaelev-default-rtdb.europe-west1.firebasedatabase.app', port=443): Max retries exceeded with url: /elevator_configs/A.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
-2026-12-16 20:52:40 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 20:53:59 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 20:54:10 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 20:55:37 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 20:57:07 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 20:57:22 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 4s
-2026-12-16 20:57:26 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 21:02:04 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 13s
-2026-12-16 21:02:05 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 21:02:05 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 21:02:18 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 21:02:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 21:02:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7295s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 21:03:35 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 21:09:59 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 22:16:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 22:16:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4448s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 22:26:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 512s, up_stops=['10'], down_stops=[]
-2026-12-16 22:26:08 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 22:26:08 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['10']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
-2026-12-16 22:27:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 22:28:01 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 132s, up_stops=[], down_stops=[]
-2026-12-16 22:28:01 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 22:28:01 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 22:28:01 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 22:28:01 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 22:30:00 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 112s, up_stops=[], down_stops=[]
-2026-12-16 22:30:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 22:30:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 22:30:00 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
-2026-12-16 22:30:00 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
-2026-12-16 22:39:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-16 22:39:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 575s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-16 22:41:53 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
-2026-12-16 22:41:53 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
-2026-12-16 22:51:55 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-16 23:34:36 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
-2026-12-16 23:34:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 23:34:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 23:34:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 23:36:08 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-16 23:40:15 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 3s
-2026-12-16 23:40:16 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-16 23:40:16 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-16 23:40:18 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-16 23:41:46 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-17 00:38:00 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-17 03:11:30 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 7s
-2026-12-17 03:11:37 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
-2026-12-17 03:50:38 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
-2026-12-17 03:52:09 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
-2026-12-17 04:51:57 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-17 07:36:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 07:36:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 32169s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-17 07:42:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
-2026-12-17 08:31:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 08:31:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3251s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-17 09:40:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 09:40:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4140s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-17 09:47:35 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
-2026-12-17 10:07:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 10:07:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1224s - resetting cycle (was in _Phase.LEG_ONE)
-2026-12-17 10:18:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 10:46:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 10:46:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1411s - resetting cycle (was in _Phase.LEG_TWO)
-2026-12-17 10:51:58 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
-2026-12-17 11:19:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1797603480.0 havdalah=1797694140.0
-2026-12-17 11:19:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1931s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 00:07:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 00:07:14 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 17868s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 00:18:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 00:19:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 661s, up_stops=['8'], down_stops=[]
+2026-12-23 00:19:22 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-23 00:19:22 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['8']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-23 04:53:45 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 09:01:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:01:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 31247s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 09:01:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-23 09:01:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-23 09:06:10 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 09:10:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:12:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 09:39:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:39:55 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1720s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 09:56:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:56:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 951s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 09:58:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 157s, up_stops=[], down_stops=['8']
+2026-12-23 09:58:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-23 09:58:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%)
+2026-12-23 10:10:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 10:10:29 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-23 10:45:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 10:45:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2107s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 10:52:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 10:52:42 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-23 10:52:42 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-23 10:53:47 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 11:02:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 11:02:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 586s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 11:15:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 11:15:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 732s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 11:23:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 486s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 12:37:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 12:37:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4431s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 12:49:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 12:49:29 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 520s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 13:39:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 13:39:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2937s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 15:34:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 15:34:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6864s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 15:37:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:00:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:00:12 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1480s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:01:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:12:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:12:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 663s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:19:44 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:48:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:48:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1755s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:53:48 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 17:39:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 17:39:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3042s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 18:16:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 18:16:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2128s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 18:59:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 18:59:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2512s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 19:47:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 19:47:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2482s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 22:05:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:06:13 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 22:06:51 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-12-23 22:06:52 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:07:00 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:07:02 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:08:02 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:08:04 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:09:34 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:20:22 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 22:40:13 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-23 22:40:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:40:30 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 5s
+2026-12-23 22:40:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:50:48 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 8s
+2026-12-23 22:50:57 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:53:49 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 22:55:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:56:55 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 23:11:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 23:11:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 12237s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 23:21:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 23:38:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 23:38:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1546s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 00:28:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 00:28:04 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2954s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 00:42:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 00:42:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 843s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 01:21:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-24 01:22:46 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-24 01:26:51 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-24 01:26:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-24 01:26:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-24 01:30:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-24 01:32:06 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-24 01:32:18 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 4s
+2026-12-24 01:32:20 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-24 01:32:21 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-24 04:53:51 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 06:57:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 06:57:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 22447s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 09:21:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 09:21:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 8574s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 09:23:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 09:47:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 09:47:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1521s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 09:48:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 65s, up_stops=[], down_stops=[]
+2026-12-24 09:48:48 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 09:48:48 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 10:08:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 10:08:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1225s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 10:13:09 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 10:13:09 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 10:13:09 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 10:19:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 10:53:52 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 11:19:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 11:19:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3601s - resetting cycle (was in _Phase.LEG_ONE)
