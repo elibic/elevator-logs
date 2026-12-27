@@ -1,0 +1,926 @@
+2026-12-16 00:56:22 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-16 00:56:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-16 01:25:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 01:25:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 11402s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 01:25:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:25:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:25:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:25:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:26:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:27:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:27:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-12-16 01:27:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:29:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:30:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:30:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 01:36:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 369s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 01:36:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:36:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 01:37:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 02:12:49 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-16 04:58:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 04:58:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 04:58:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 04:58:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 04:58:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 04:58:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 04:59:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 07:00:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 07:00:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 07:36:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 07:36:07 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2272s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 07:36:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 07:36:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 07:37:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 07:37:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:04:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 13:16:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 13:16:07 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-16 13:30:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 13:30:35 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 934s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 13:30:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-16 13:31:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:31:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:32:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:38:51 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 423s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 13:38:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:38:54 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:39:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:39:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:42:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 13:42:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:42:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:42:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:42:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:46:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:46:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-16 13:46:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:46:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:46:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:46:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:53:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 13:53:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 442s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 13:53:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:54:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:54:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:54:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:54:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:55:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:56:54 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:56:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 13:58:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:00:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:00:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:00:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:00:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:00:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:01:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:01:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:02:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:02:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 14:22:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 14:22:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1174s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-16 18:49:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:49:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:49:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:50:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:50:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:51:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:51:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:53:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:54:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 18:54:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:00:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 19:00:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 376s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-16 19:00:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:00:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:00:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:00:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:00:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:02:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:02:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:03:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:04:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:04:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:05:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:05:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:06:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:08:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:08:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:08:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:08:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:09:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:09:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 19:10:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 21:09:47 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-16 21:09:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:10:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:10:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:10:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:10:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:11:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:12:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:13:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:14:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:14:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:14:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:17:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:17:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:17:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:17:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:18:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:18:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:18:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:18:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:18:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:19:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 21:19:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:19:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:19:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:20:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:21:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:21:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:21:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:21:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:21:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:23:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 21:30:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 22:46:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:46:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:46:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:47:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:47:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:50:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:50:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:50:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:50:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:50:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:51:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:52:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:52:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:52:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:52:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:53:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:53:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:54:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:54:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:55:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:55:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:55:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:55:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-16 22:55:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:59:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-16 22:59:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 12:52:11 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:01:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 13:01:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 393s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-17 13:11:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 13:20:59 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:31:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 13:31:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 581s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-17 13:40:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 13:42:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:43:49 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:48:13 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:49:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 13:51:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:01:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:01:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:11:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:11:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:20:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:21:10 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:21:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:24:43 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:35:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:43:02 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1107s, up_stops=['-1', '0', '-1', '9', '-1', '9', '10', '-1', '9', '-1', '10', '0', '11'], down_stops=['-1', '5', '8', '9', '0']
+2026-12-17 14:43:02 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-17 14:43:02 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11', '9']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 67%, ירידה 44%); קפיצות-אחורה (עלייה 5, ירידה 3); 5 חריגות טיימינג
+2026-12-17 14:44:02 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-17 14:45:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 14:45:57 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 14:45:57 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-17 14:45:57 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-17 14:47:28 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-17 14:55:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:09:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:09:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 344s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-17 15:21:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:32:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:40:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:40:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:40:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:40:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:41:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:41:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:41:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:41:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:41:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:43:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:43:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:44:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:44:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:44:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:44:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:44:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:45:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:45:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:45:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 746s, up_stops=['-1', '3', '-1', '10', '-1', '10'], down_stops=['11', '10', '0', '-2']
+2026-12-17 15:46:08 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-17 15:46:08 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '3']; עצירות לא חוקיות בירידה: ['10']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 1 חריגות טיימינג
+2026-12-17 15:46:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:46:59 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 15:46:59 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-17 15:46:59 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-17 15:47:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:47:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-17 15:47:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:47:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:47:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:48:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:48:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:48:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:48:59 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-17 15:50:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:50:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:50:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:50:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:50:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:51:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 15:51:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:51:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:51:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:51:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:51:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:54:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-17 15:54:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:54:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:54:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:55:43 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-17 15:55:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:54 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:58:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:59:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-17 15:59:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 13:01:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 13:12:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 13:26:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 13:26:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 515s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-18 13:33:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 401s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-18 13:45:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 13:56:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:00:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 14:02:29 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://ramada-elev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-18 14:03:29 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-18 14:11:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:11:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 779s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-18 14:13:43 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 14:18:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 14:21:47 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 14:22:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:32:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:44:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:54:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 14:57:05 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 2131s, up_stops=['-1', '9', '-1', '3', '7', '-1', '3', '0', '-1', '3', '1', '-1', '1', '-1', '3', '1', '-1', '2', '-1', '1', '-1', '5', '-1', '9', '6', '-1', '8', '-1', '9', '10', '11'], down_stops=['-1', '7', '-1', '7', '6', '-1', '1', '11', '6', '4', '-1']
+2026-12-18 14:57:05 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-18 14:57:05 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '11', '2', '3', '5', '6', '7', '8', '9']; עצירות לא חוקיות בירידה: ['4', '6']; כיסוי קומות חלקי (עלייה 67%, ירידה 44%); קפיצות-אחורה (עלייה 15, ירידה 4); חזרות על קומות (עלייה 19, ירידה 5); 10 חריגות טיימינג
+2026-12-18 14:59:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 14:59:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 14:59:56 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-18 14:59:56 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-18 15:00:27 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 15:04:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 15:07:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 15:14:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 15:18:15 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 620s, up_stops=['-1', '1', '4', '10', '1', '10', '-1', '7', '2', '-1', '1', '-1', '11'], down_stops=['6', '3', '1', '-1']
+2026-12-18 15:18:15 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-18 15:18:15 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['1', '10', '11', '2', '4', '7']; עצירות לא חוקיות בירידה: ['6']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); קפיצות-אחורה (עלייה 5, ירידה 0); 6 חריגות טיימינג
+2026-12-18 15:20:16 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 15:22:36 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 274s, up_stops=['11'], down_stops=[]
+2026-12-18 15:22:36 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-18 15:22:36 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-18 15:22:36 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-18 15:22:36 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-18 15:22:38 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 15:23:03 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 15:23:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-18 15:23:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-18 15:23:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 15:23:33 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 15:24:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 15:26:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:26:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:27:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:28:18 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-18 15:29:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:29:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:30:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:30:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:30:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:31:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:31:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:31:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:31:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:31:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:32:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 15:32:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:43:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:43:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:44:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:44:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:44:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:45:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:46:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-18 16:46:22 [INFO] detector: AutoLearner: suggestion from 5459 cycles (consistency=0.97, cv=0.109)
+2026-12-18 16:46:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:46:24 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 16:46:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:47:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 16:47:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:47:23 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 16:48:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:48:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:48:42 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:48:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:49:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:49:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:49:40 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:50:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:50:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:50:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:50:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:50:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:51:32 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:51:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:51:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:52:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:52:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:52:35 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:54:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:54:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-18 16:54:57 [INFO] detector: AutoLearner: suggestion from 5460 cycles (consistency=0.97, cv=0.109)
+2026-12-18 16:55:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:55:00 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 16:55:01 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:55:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:55:57 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 16:56:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:56:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:56:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:56:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:56:57 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:56:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:57:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 16:57:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:57:43 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:58:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:58:21 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:58:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 16:58:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:36:39 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 17:37:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 17:37:50 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:37:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:38:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:38:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:38:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:39:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:39:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:39:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:40:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:40:09 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:40:37 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:40:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:41:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:41:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:43:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:43:17 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-18 17:43:18 [INFO] detector: AutoLearner: suggestion from 5466 cycles (consistency=0.97, cv=0.109)
+2026-12-18 17:43:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:43:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 17:43:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:44:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:44:48 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-18 17:45:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:45:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:45:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:45:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:46:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:46:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:46:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:46:52 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:46:53 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:47:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:47:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:47:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:47:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-18 17:48:14 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:48:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:48:17 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:48:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:49:11 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:49:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:50:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-18 17:51:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-18 17:51:45 [INFO] detector: AutoLearner: suggestion from 5467 cycles (consistency=0.97, cv=0.109)
+2026-12-18 17:51:48 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 12:53:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 12:55:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 12:55:03 [INFO] detector: AutoLearner: suggestion from 5608 cycles (consistency=0.96, cv=0.110)
+2026-12-19 12:55:03 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 12:56:33 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:03:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:03:09 [INFO] detector: AutoLearner: suggestion from 5609 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:03:09 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:03:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:04:39 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:11:39 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:11:40 [INFO] detector: AutoLearner: suggestion from 5610 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:11:46 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:13:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:13:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:19:19 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 488s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:19:20 [INFO] detector: AutoLearner: suggestion from 5611 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:19:25 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:21:55 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:23:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:27:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:27:53 [INFO] detector: AutoLearner: suggestion from 5612 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:27:55 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:30:23 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:33:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:35:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:36:01 [INFO] detector: AutoLearner: suggestion from 5613 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:36:03 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:38:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:43:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:43:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:43:43 [INFO] detector: AutoLearner: suggestion from 5614 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:43:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:44:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:52:17 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:52:18 [INFO] detector: AutoLearner: suggestion from 5615 cycles (consistency=0.96, cv=0.110)
+2026-12-19 13:52:20 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:53:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 13:53:53 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 13:59:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 13:59:55 [INFO] detector: AutoLearner: suggestion from 5616 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:00:00 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:00:30 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:03:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:08:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:08:23 [INFO] detector: AutoLearner: suggestion from 5617 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:08:25 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:09:24 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:14:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:16:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '-1', '-2']
+2026-12-19 14:16:32 [INFO] detector: AutoLearner: suggestion from 5618 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:16:35 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:17:32 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:24:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:24:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:24:18 [INFO] detector: AutoLearner: suggestion from 5619 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:24:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:26:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:32:15 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:32:22 [INFO] detector: AutoLearner: suggestion from 5620 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:32:25 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:34:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:34:53 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:40:20 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:40:21 [INFO] detector: AutoLearner: suggestion from 5621 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:40:21 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:40:51 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:44:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:48:26 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 486s, up_stops=['-2', '-1', '0', '11'], down_stops=['9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:48:27 [INFO] detector: AutoLearner: suggestion from 5622 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:48:27 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:49:58 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:54:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 14:56:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 14:56:34 [INFO] detector: AutoLearner: suggestion from 5623 cycles (consistency=0.96, cv=0.110)
+2026-12-19 14:56:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 14:58:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:04:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:05:10 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:05:11 [INFO] detector: AutoLearner: suggestion from 5624 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:05:13 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:06:42 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:12:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:12:48 [INFO] detector: AutoLearner: suggestion from 5625 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:12:48 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:14:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:14:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:20:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:20:55 [INFO] detector: AutoLearner: suggestion from 5626 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:20:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:22:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:24:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:28:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:28:58 [INFO] detector: AutoLearner: suggestion from 5627 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:28:58 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:30:28 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:34:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:37:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:37:06 [INFO] detector: AutoLearner: suggestion from 5628 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:37:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:38:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:44:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:45:09 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '1'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:45:09 [INFO] detector: AutoLearner: suggestion from 5629 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:45:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:46:40 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:53:17 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 15:53:18 [INFO] detector: AutoLearner: suggestion from 5630 cycles (consistency=0.96, cv=0.110)
+2026-12-19 15:53:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 15:54:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 15:55:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:01:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:01:28 [INFO] detector: AutoLearner: suggestion from 5631 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:01:28 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:02:58 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:04:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:09:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:09:29 [INFO] detector: AutoLearner: suggestion from 5632 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:09:29 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:11:29 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:14:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:17:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:17:34 [INFO] detector: AutoLearner: suggestion from 5633 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:17:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:19:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:24:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:25:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:25:40 [INFO] detector: AutoLearner: suggestion from 5634 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:25:41 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:27:11 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:34:11 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 485s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '6', '3', '1', '0', '-1', '-2']
+2026-12-19 16:34:17 [INFO] detector: AutoLearner: suggestion from 5635 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:34:26 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:34:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:36:52 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:41:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 484s, up_stops=['-2', '-1'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:41:50 [INFO] detector: AutoLearner: suggestion from 5636 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:41:51 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:42:21 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:45:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:49:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:49:56 [INFO] detector: AutoLearner: suggestion from 5637 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:49:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:50:56 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:55:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 16:58:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 16:58:05 [INFO] detector: AutoLearner: suggestion from 5638 cycles (consistency=0.96, cv=0.110)
+2026-12-19 16:58:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 16:59:07 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:05:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:06:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 487s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 17:06:43 [INFO] detector: AutoLearner: suggestion from 5639 cycles (consistency=0.96, cv=0.110)
+2026-12-19 17:06:45 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:07:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:14:45 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 486s, up_stops=['-2', '-1', '0'], down_stops=['11', '9', '7', '5', '3', '1', '0', '-1', '-2']
+2026-12-19 17:14:46 [INFO] detector: AutoLearner: suggestion from 5640 cycles (consistency=0.96, cv=0.110)
+2026-12-19 17:14:48 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:15:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:15:46 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:25:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:27:34 [INFO] shabbat_detector.fsm: [A] DetectorState.SHABBAT → DetectorState.CANDIDATE_EXIT
+2026-12-19 17:27:34 [INFO] detector: SHABBAT TRANSITION SHABBAT -> CANDIDATE_EXIT | סיבה: 2 חריגות תוך 10 דקות - ממתין לאישור יציאה
+2026-12-19 17:29:04 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-19 17:35:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:38:20 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_EXIT → DetectorState.NORMAL
+2026-12-19 17:38:20 [INFO] detector: Watchdog: CANDIDATE_EXIT timeout expired
+2026-12-19 17:38:20 [INFO] detector: SHABBAT TRANSITION CANDIDATE_EXIT -> NORMAL | סיבה: יציאה ממצב שבת - פסק זמן ב-CANDIDATE_EXIT
+2026-12-19 17:40:40 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-19 17:40:51 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR', 'SHABBAT_ACTIVE'])
+2026-12-19 17:45:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:45:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:45:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:46:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:46:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:46:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:46:56 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:20 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:31 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:47:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:48:03 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:48:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:49:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:49:30 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:49:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:50:02 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:50:05 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:56:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-19 17:56:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 394s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-19 17:56:47 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:56:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:56:51 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:57:12 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:57:22 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 17:58:24 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 18:00:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 18:01:08 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-19 18:01:13 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 12:56:13 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-20 13:00:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-20 13:00:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 384s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-20 13:00:48 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:01:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:01:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:02:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:02:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:03:00 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:03:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:03:06 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:03:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:06:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:07:36 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:08:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-20 13:08:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:19:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-20 13:19:25 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 688s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-20 13:19:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:20:16 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:23:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:23:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:23:29 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:24:59 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-20 13:24:59 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-20 13:30:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-20 13:30:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 397s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-20 13:39:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 554s, up_stops=['-1', '-2', '8'], down_stops=[]
+2026-12-21 12:54:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:03:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:10:25 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 1029s, up_stops=['-1', '9', '11'], down_stops=['-1', '3', '8', '-1', '3', '5']
+2026-12-21 13:10:25 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-21 13:10:25 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '9']; עצירות לא חוקיות בירידה: ['8']; כיסוי קומות חלקי (עלייה 33%, ירידה 33%); 5 חריגות טיימינג
+2026-12-21 13:10:55 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-21 13:11:14 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 13:11:14 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-21 13:11:14 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-21 13:12:15 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-21 13:16:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:16:47 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 13:20:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 13:25:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 314s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-21 13:27:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:36:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:43:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 13:47:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 13:47:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 14:02:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 14:02:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 470s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-21 14:18:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 14:18:18 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 362s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-21 14:28:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 14:38:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 14:38:29 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 381s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-21 14:45:51 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to TOP without reaching BOTTOM
+2026-12-21 14:49:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 14:51:01 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-21 15:01:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-21 15:01:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 634s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-21 15:01:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:23 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:25 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:27 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:01:58 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:02:44 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:02:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:02:46 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:02:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:02:55 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:03:15 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 15:03:15 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:03:33 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:03:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:03:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:04:38 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:07:28 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:07:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:08:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:08:49 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-21 15:08:49 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:09:19 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:09:26 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-21 15:09:39 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 13:01:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 13:20:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 13:33:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 13:36:34 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 13:37:11 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 13:41:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 13:46:28 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 471s, up_stops=['-1', '5', '2', '3', '11'], down_stops=['10']
+2026-12-22 13:46:28 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 13:46:28 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '2', '3', '5']; עצירות לא חוקיות בירידה: ['10']; כיסוי קומות חלקי (עלייה 33%, ירידה 0%); 5 חריגות טיימינג
+2026-12-22 13:46:58 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 13:52:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 13:55:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 633s, up_stops=['-1', '0', '2', '-1', '3', '10'], down_stops=['11', '6', '-1', '8', '-1', '-2']
+2026-12-22 13:55:35 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 13:55:35 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 13:55:36 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 13:55:36 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '2', '3']; עצירות לא חוקיות בירידה: ['6', '8']; כיסוי קומות חלקי (עלייה 67%, ירידה 33%); 8 חריגות טיימינג
+2026-12-22 13:55:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 13:58:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:03:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 14:03:47 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 14:03:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 14:03:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 14:05:17 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:12:49 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 541s, up_stops=['-1', '11'], down_stops=['-1', '9', '11', '0', '-1', '11', '-1', '-2']
+2026-12-22 14:12:49 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 14:12:49 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 33%, ירידה 56%); 4 חריגות טיימינג
+2026-12-22 14:13:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 14:13:50 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:15:13 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 14:15:13 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 14:15:13 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 14:16:43 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:19:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 355s, up_stops=['-1', '11', '0', '10'], down_stops=['-1', '-2']
+2026-12-22 14:19:58 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 14:19:58 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['10', '11']; כיסוי קומות חלקי (עלייה 67%, ירידה 22%); 2 חריגות טיימינג
+2026-12-22 14:20:58 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:22:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 14:22:31 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 14:22:31 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 14:23:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 14:24:01 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:26:01 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 231s, up_stops=['-2', '-1', '0', '4', '11'], down_stops=['-1', '-2']
+2026-12-22 14:26:01 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 14:26:01 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '4']; כיסוי קומות חלקי (עלייה 100%, ירידה 22%); 4 חריגות טיימינג
+2026-12-22 14:26:32 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:26:48 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 14:26:48 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 14:26:48 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 14:27:18 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:33:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 14:42:05 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-22 14:42:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 967s, up_stops=['0', '-1', '6', '5', '-1', '11', '-1', '0'], down_stops=['-1', '4', '0', '-1', '4', '8', '-1']
+2026-12-22 14:42:42 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 14:42:42 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '5', '6']; עצירות לא חוקיות בירידה: ['4', '8']; כיסוי קומות חלקי (עלייה 67%, ירידה 22%); 6 חריגות טיימינג
+2026-12-22 14:43:42 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:44:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 14:52:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 569s, up_stops=['-1', '11'], down_stops=['10', '4', '-1', '0', '-1', '4', '-1', '2']
+2026-12-22 14:52:33 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 14:52:33 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 14:52:33 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 14:52:33 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['10', '2', '4']; כיסוי קומות חלקי (עלייה 33%, ירידה 22%); 5 חריגות טיימינג
+2026-12-22 14:52:36 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:53:34 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 14:56:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:02:17 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-22 15:06:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:09:29 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-22 15:17:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:23:50 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-22 15:27:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:30:09 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 2265s, up_stops=['-2', '-1', '11', '9', '-1', '0', '-1', '6', '-2'], down_stops=['11', '-1', '10', '8', '-1', '11', '6', '-1', '11', '-1', '11', '-1', '3', '-1', '8', '4', '-1', '-2', '-1', '0', '8', '2', '-1', '-2', '0', '-2', '1', '-1', '2', '-1', '-2']
+2026-12-22 15:30:09 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 15:30:09 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 15:30:09 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 15:30:09 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '6', '9']; עצירות לא חוקיות בירידה: ['10', '2', '4', '6', '8']; קפיצות-אחורה (עלייה 4, ירידה 12); חזרות על קומות (עלייה 3, ירידה 20); 11 חריגות טיימינג
+2026-12-22 15:30:12 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:30:40 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:37:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:45:08 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 873s, up_stops=['-2', '0', '-1', '8', '11'], down_stops=['-1', '11', '-1', '3', '-1']
+2026-12-22 15:45:08 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 15:45:08 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 15:45:08 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 15:45:08 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11', '8']; כיסוי קומות חלקי (עלייה 100%, ירידה 33%); 5 חריגות טיימינג
+2026-12-22 15:45:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:46:07 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 15:46:07 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 15:46:07 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 15:46:10 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:47:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 15:48:08 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:54:35 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 553s, up_stops=['-1', '11'], down_stops=['0', '3', '-1', '8', '-1', '6', '7']
+2026-12-22 15:54:35 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-22 15:54:35 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL | סיבה: מחזור לא תאם - עצירות לא חוקיות בעלייה: ['11']; עצירות לא חוקיות בירידה: ['6', '8']; כיסוי קומות חלקי (עלייה 33%, ירידה 44%); 7 חריגות טיימינג
+2026-12-22 15:55:06 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 15:59:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 16:13:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 16:16:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 321s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-22 16:22:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 16:53:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 16:56:22 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-22 16:56:22 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT | סיבה: מחזור אפשרי החל - ממתין להשלמה
+2026-12-22 16:58:23 [INFO] detector: Config updated remotely (keys=['SHABBAT_DETECTOR'])
+2026-12-22 17:00:24 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-22 17:07:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 17:07:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 437s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-22 17:20:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 17:22:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:28:34 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 395s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-22 17:28:34 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:29:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:29:10 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:30:41 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:30:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: 2 start(s), 1 end(s) (geo=281184, diaspora=True)
+2026-12-22 17:30:45 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:31:04 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:31:07 [WARNING] shabbat_detector.state_persistence: Could not save state to /var/lib/shabbat_detector/state_A.json: [Errno 28] No space left on device
+2026-12-22 17:31:58 [WARNING] shabbat_detector.state_persistence: Could not save state
