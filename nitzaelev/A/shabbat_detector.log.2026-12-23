@@ -1,0 +1,1175 @@
+2026-12-23 00:07:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 00:07:14 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 17868s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 00:18:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 00:19:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 661s, up_stops=['8'], down_stops=[]
+2026-12-23 00:19:22 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-23 00:19:22 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['8']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-23 04:53:45 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 09:01:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:01:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 31247s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 09:01:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-23 09:01:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-23 09:06:10 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 09:10:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:12:39 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 09:39:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:39:55 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1720s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 09:56:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 09:56:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 951s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 09:58:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 157s, up_stops=[], down_stops=['8']
+2026-12-23 09:58:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-23 09:58:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%)
+2026-12-23 10:10:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 10:10:29 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-23 10:45:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 10:45:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2107s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 10:52:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 10:52:42 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-23 10:52:42 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-23 10:53:47 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 11:02:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 11:02:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 586s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 11:15:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 11:15:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 732s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 11:23:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 486s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 12:37:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 12:37:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4431s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 12:49:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 12:49:29 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 520s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 13:39:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 13:39:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2937s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 15:34:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 15:34:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6864s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 15:37:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:00:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:00:12 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1480s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:01:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:12:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:12:00 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 663s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:19:44 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-23 16:48:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 16:48:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1755s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 16:53:48 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 17:39:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 17:39:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3042s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 18:16:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 18:16:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2128s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-23 18:59:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 18:59:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2512s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 19:47:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 19:47:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2482s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 22:05:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:06:13 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 22:06:51 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-12-23 22:06:52 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:07:00 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:07:02 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:08:02 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:08:04 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:09:34 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 22:20:22 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 22:40:13 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-23 22:40:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:40:30 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 5s
+2026-12-23 22:40:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:50:48 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 8s
+2026-12-23 22:50:57 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-23 22:53:49 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-23 22:55:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-23 22:56:55 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-23 23:11:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 23:11:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 12237s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-23 23:21:24 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-23 23:38:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-23 23:38:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1546s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 00:28:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 00:28:04 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2954s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 00:42:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 00:42:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 843s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 01:21:15 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-24 01:22:46 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-24 01:26:51 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-24 01:26:51 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-24 01:26:53 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-24 01:30:35 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-24 01:32:06 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-24 01:32:18 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 4s
+2026-12-24 01:32:20 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-24 01:32:21 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-24 04:53:51 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 06:57:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 06:57:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 22447s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 09:21:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 09:21:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 8574s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 09:23:22 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 09:47:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 09:47:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1521s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 09:48:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 65s, up_stops=[], down_stops=[]
+2026-12-24 09:48:48 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 09:48:48 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 10:08:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 10:08:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1225s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 10:13:09 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 10:13:09 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 10:13:09 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 10:19:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 10:53:52 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 11:19:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 11:19:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3601s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 12:07:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 12:07:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2861s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 12:16:26 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 500s, up_stops=[], down_stops=['8']
+2026-12-24 12:16:26 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 12:16:26 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 1 חריגות טיימינג
+2026-12-24 12:33:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 12:33:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 982s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 12:34:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 65s, up_stops=[], down_stops=[]
+2026-12-24 12:34:49 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 12:34:49 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 12:34:49 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 12:34:49 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 12:49:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 12:49:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 905s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 12:59:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 12:59:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 591s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 13:01:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 13:01:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 13:17:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 13:17:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 991s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 13:27:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 564s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 13:29:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 13:56:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 13:56:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1723s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 14:56:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 14:56:47 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3556s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 14:58:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 15:36:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 15:36:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2363s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 15:38:26 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 15:41:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 266s, up_stops=[], down_stops=['2']
+2026-12-24 15:41:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 15:41:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בירידה: ['2']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 15:46:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 15:46:02 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 15:46:02 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 15:50:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 15:52:15 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 379s, up_stops=['5'], down_stops=['5']
+2026-12-24 15:52:15 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 15:52:15 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['5']; כיסוי קומות חלקי (עלייה 0%, ירידה 17%)
+2026-12-24 16:11:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 16:11:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1207s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 16:18:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 16:18:37 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 16:18:37 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 16:22:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 16:23:11 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 16:30:41 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 16:45:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 16:45:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 847s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 16:47:54 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 16:51:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 236s, up_stops=[], down_stops=['8']
+2026-12-24 16:51:29 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 16:51:29 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%)
+2026-12-24 16:53:53 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 17:01:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 17:01:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 665s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 17:04:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 169s, up_stops=['8'], down_stops=[]
+2026-12-24 17:04:54 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 17:04:54 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 17:04:54 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 17:04:54 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['8']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-24 17:15:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 17:15:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 646s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 17:21:19 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 17:21:19 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 17:21:19 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 17:28:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 17:30:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 490s, up_stops=[], down_stops=[]
+2026-12-24 17:30:59 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 17:30:59 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 18:02:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 18:02:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1948s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 18:04:23 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 18:04:23 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 18:04:23 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 18:16:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 18:16:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 813s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 18:18:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 18:24:57 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 385s, up_stops=[], down_stops=[]
+2026-12-24 18:24:57 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-24 18:24:57 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-24 18:35:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 18:35:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 668s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 18:49:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 18:49:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 815s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 18:49:59 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-24 18:49:59 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-24 19:28:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 19:28:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2310s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 19:50:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 19:50:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1303s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 19:59:55 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-24 20:36:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 20:36:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2275s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-24 20:59:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 20:59:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1301s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 21:28:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 21:28:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1751s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 22:15:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 22:15:55 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2787s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 22:24:51 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-24 22:53:54 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-24 22:56:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 22:56:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1840s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-24 23:25:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-24 23:25:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1661s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 00:09:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 00:09:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2188s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 00:38:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 00:38:35 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1294s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 03:06:39 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-25 03:08:09 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-25 04:53:56 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-25 08:05:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 08:05:39 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 26733s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 08:21:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 08:21:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 834s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 08:36:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 08:36:09 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 875s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 08:37:31 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 08:47:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 08:47:08 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 600s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 08:50:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 88s, up_stops=['11'], down_stops=[]
+2026-12-25 08:50:30 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 08:50:30 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-25 09:19:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 09:19:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1842s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 09:20:45 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 66s, up_stops=[], down_stops=[]
+2026-12-25 09:20:45 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 09:20:45 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 09:20:45 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 09:20:45 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 09:35:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 09:35:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 840s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 09:35:56 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 09:35:56 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 09:39:21 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 09:46:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 09:47:57 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 09:58:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 09:58:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 668s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 10:00:37 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 10:04:28 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 10:20:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 10:20:51 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 926s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 10:30:55 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 10:30:55 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 541s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 10:40:05 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 10:41:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 10:41:31 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 10:45:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 875s, up_stops=['7', '10', '10'], down_stops=['8']
+2026-12-25 10:45:47 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 10:45:47 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['10', '7']; כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 3 חריגות טיימינג
+2026-12-25 10:53:57 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-25 11:06:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 11:06:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1100s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 11:06:46 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 11:06:46 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 11:32:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 11:32:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1510s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 11:34:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 75s, up_stops=[], down_stops=[]
+2026-12-25 11:34:32 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 11:34:32 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 11:43:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 11:43:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 575s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 11:55:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 11:55:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 742s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 11:57:55 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 11:57:55 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 11:57:55 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 12:03:08 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 12:07:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 12:09:24 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 12:11:53 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 12:21:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 12:21:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 684s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 12:25:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 78s, up_stops=[], down_stops=[]
+2026-12-25 12:25:04 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 12:25:04 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 12:29:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 384s, up_stops=[], down_stops=[]
+2026-12-25 12:29:58 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 12:29:58 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 12:29:58 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 12:29:58 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 12:36:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 12:44:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 865s, up_stops=[], down_stops=[]
+2026-12-25 12:44:53 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 12:44:53 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 12:44:53 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 12:44:53 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 13:54:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 13:54:12 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 4215s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 13:56:42 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 13:56:42 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 13:56:42 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 13:59:49 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:14:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 14:14:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 652s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 14:19:02 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:24:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 382s, up_stops=[], down_stops=[]
+2026-12-25 14:24:53 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 14:24:53 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 14:26:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 14:29:20 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:29:20 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 14:29:20 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 14:32:46 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 118s, up_stops=[], down_stops=['10']
+2026-12-25 14:32:46 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 14:32:46 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 1 חריגות טיימינג
+2026-12-25 14:41:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 14:41:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 648s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 14:43:16 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:43:16 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 14:43:16 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 14:45:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 115s, up_stops=[], down_stops=[]
+2026-12-25 14:45:05 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-25 14:45:05 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-25 14:48:44 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:48:44 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-25 14:48:44 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-25 14:50:20 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-25 14:59:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 14:59:50 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 517s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 15:04:50 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 15:17:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 15:17:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 660s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 15:27:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 15:27:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 622s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 15:32:51 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 15:40:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 15:40:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 557s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 15:46:20 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-25 15:55:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 15:55:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 546s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-25 16:20:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 16:20:13 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1427s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-25 16:20:27 [INFO] detector: SCHEDULE TRANSITION: SHABBAT_ACTIVE := True | סיבה: כניסה למצב שבת לפי לוח זמנים - 20 דק' לפני הדלקת נרות
+2026-12-25 16:21:57 [INFO] detector: Config updated remotely (keys=['SHABBAT_ACTIVE', 'SHABBAT_DETECTOR'])
+2026-12-25 16:26:11 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 307s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 16:26:11 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.SHABBAT
+2026-12-25 16:26:11 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> SHABBAT (masked by override=auto, source=schedule) | סיבה: נכנס למצב שבת — מחזור תאם הגדרות: כיסוי עלייה 100% / ירידה 100%, נסיעה רצופה (0 קפיצות-אחורה), משך 307.0s (0.53× הצפוי 574.0s), 1 חריגות טיימינג
+2026-12-25 16:29:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 16:32:15 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 16:39:17 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 16:39:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 16:47:19 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 16:49:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 16:54:00 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-25 16:54:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:00:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:00:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:07:57 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:10:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:14:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:20:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:21:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:29:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:30:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:36:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:40:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:42:38 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:50:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 17:51:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 17:58:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:00:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:04:15 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:10:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:12:11 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:19:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:20:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:25:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:30:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:31:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:38:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:40:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:46:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 18:50:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 18:53:00 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:00:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:01:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:08:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:10:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:14:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:20:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:21:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:29:31 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:30:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:36:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:40:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:43:09 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:50:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 19:50:10 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 19:57:37 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:00:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:03:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:10:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:10:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:17:46 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:20:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:24:17 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:30:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:31:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:39:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:40:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:45:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 20:50:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 20:53:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:00:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:00:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:07:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:10:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:14:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:20:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:21:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 427s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:28:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:30:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:36:03 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:40:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:43:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:49:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 21:50:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 21:55:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:00:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:04:09 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:09:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:10:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:17:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:20:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:24:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:30:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:32:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:37:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:40:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:45:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:50:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 22:53:21 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 22:54:21 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-25 22:58:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:00:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:06:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:10:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:13:34 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:20:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:21:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:28:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:30:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:34:38 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:40:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:41:39 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:49:36 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-25 23:50:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-25 23:55:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:00:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:03:16 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:10:25 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:10:41 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:17:21 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:20:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:24:25 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:30:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:31:27 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:37:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:40:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:44:31 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:50:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 00:52:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 00:59:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:00:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:06:37 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:10:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:12:38 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:20:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:21:03 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:27:41 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:30:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:34:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:40:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:40:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:49:10 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 01:50:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 01:55:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:00:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:03:16 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:09:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:10:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:16:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:20:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:22:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:30:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:31:18 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:38:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:40:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:45:26 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:50:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 02:52:25 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 02:58:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 03:00:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:05:03 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 03:10:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:12:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 03:20:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:27:06 [INFO] detector: Watchdog: no-report violation
+2026-12-26 03:30:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:35:36 [INFO] detector: Watchdog: missed-cycle violation (24m since last match)
+2026-12-26 03:40:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:42:07 [INFO] detector: Watchdog: no-report violation
+2026-12-26 03:42:07 [INFO] shabbat_detector.fsm: [A] DetectorState.SHABBAT → DetectorState.CANDIDATE_EXIT
+2026-12-26 03:42:07 [INFO] detector: SHABBAT TRANSITION SHABBAT -> CANDIDATE_EXIT (masked by override=auto, source=schedule) | סיבה: 3 חריגות תוך 20 דקות — ממתין לאישור יציאה
+2026-12-26 03:50:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 03:57:08 [INFO] detector: Watchdog: no-report violation
+2026-12-26 03:59:38 [INFO] detector: Watchdog: missed-cycle violation (48m since last match)
+2026-12-26 04:00:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 04:10:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 04:12:09 [INFO] detector: Watchdog: no-report violation
+2026-12-26 04:12:09 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_EXIT → DetectorState.NORMAL
+2026-12-26 04:12:09 [INFO] detector: SHABBAT TRANSITION CANDIDATE_EXIT -> NORMAL (masked by override=auto, source=schedule) | סיבה: יציאה ממצב שבת — 3 חריגות תוך 20 דקות
+2026-12-26 04:54:40 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-26 06:25:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 06:25:17 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 11618s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 06:31:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 311s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 06:31:52 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 06:31:52 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 06:31:52 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.SHABBAT
+2026-12-26 06:31:52 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> SHABBAT (masked by override=auto, source=schedule) | סיבה: נכנס למצב שבת — מחזור תאם הגדרות: כיסוי עלייה 100% / ירידה 100%, נסיעה רצופה (0 קפיצות-אחורה), משך 311.0s (0.54× הצפוי 574.0s), 1 חריגות טיימינג
+2026-12-26 06:35:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 06:38:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 06:45:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 06:45:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 06:52:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 06:55:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:00:27 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:05:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:06:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:13:01 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:15:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:21:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:25:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:28:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:35:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:35:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:41:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:45:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 07:48:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:55:11 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 07:55:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:03:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:05:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:09:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:15:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:17:39 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:24:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:25:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:30:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:35:47 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:37:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:44:25 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:45:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:51:28 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 08:55:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 08:59:54 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:05:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:06:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:13:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:15:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:20:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:25:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:28:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:35:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 424s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:35:50 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:42:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:45:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:47:43 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 09:55:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 09:56:10 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:02:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:05:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:10:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:15:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:16:19 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:24:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:25:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:30:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:35:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:36:53 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:43:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:45:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:50:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 10:54:55 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-26 10:55:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 10:59:20 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:05:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 11:06:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:12:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:15:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 11:20:01 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:25:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 11:26:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:34:33 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 426s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:35:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 11:41:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:45:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 11:47:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:55:37 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 11:55:59 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:02:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:06:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:09:39 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:15:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:16:00 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:22:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:26:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:30:41 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:36:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:36:48 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:43:49 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:46:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:51:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 12:56:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 12:57:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 419s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:05:46 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:06:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 13:12:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:16:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 13:18:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:26:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 13:26:25 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:33:27 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:36:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 13:39:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:46:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 13:47:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:54:32 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 13:56:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:01:03 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:06:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:08:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:16:01 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:16:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:21:39 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:26:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:29:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:36:08 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:36:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:43:13 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:46:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:51:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 14:56:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 14:56:58 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:03:30 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 344s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:06:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 15:10:55 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:16:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 15:16:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:24:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:26:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 15:30:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:36:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 15:38:59 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:45:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:46:12 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 15:53:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 15:56:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:00:03 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:06:13 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:07:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:12:42 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:16:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:21:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:26:14 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:26:45 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:33:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:36:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:41:50 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 423s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:46:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 16:49:12 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:55:17 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-26 16:55:51 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 16:56:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:03:16 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 17:06:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:09:23 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 17:16:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:16:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 17:23:56 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 421s, up_stops=['4'], down_stops=['11', '10', '9', '8', '6', '5']
+2026-12-26 17:26:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:36:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:39:19 [INFO] detector: Watchdog: no-report violation
+2026-12-26 17:43:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1280s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 17:46:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 17:46:50 [INFO] detector: Watchdog: missed-cycle violation (24m since last match)
+2026-12-26 17:48:23 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-26 17:52:20 [INFO] detector: SCHEDULE TRANSITION: SHABBAT_ACTIVE := False | סיבה: יציאה ממצב שבת לפי לוח זמנים - 30 דק' אחרי הבדלה
+2026-12-26 17:54:20 [INFO] detector: Config updated remotely (keys=['SHABBAT_ACTIVE', 'SHABBAT_DETECTOR'])
+2026-12-26 17:56:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:03:51 [INFO] detector: Watchdog: no-report violation
+2026-12-26 18:06:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:10:51 [INFO] detector: Watchdog: missed-cycle violation (48m since last match)
+2026-12-26 18:10:51 [INFO] shabbat_detector.fsm: [A] DetectorState.SHABBAT → DetectorState.CANDIDATE_EXIT
+2026-12-26 18:10:51 [INFO] detector: SHABBAT TRANSITION SHABBAT -> CANDIDATE_EXIT (masked by override=auto, source=schedule) | סיבה: 2 מחזורים חריגים ברצף — ממתין לאישור יציאה
+2026-12-26 18:13:32 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1534s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-26 18:16:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:26:22 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:30:22 [INFO] detector: Watchdog: no-report violation
+2026-12-26 18:34:52 [INFO] detector: Watchdog: missed-cycle violation (72m since last match)
+2026-12-26 18:36:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:45:23 [INFO] detector: Watchdog: no-report violation
+2026-12-26 18:45:23 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_EXIT → DetectorState.NORMAL
+2026-12-26 18:45:23 [INFO] detector: SHABBAT TRANSITION CANDIDATE_EXIT -> NORMAL (masked by override=auto, source=schedule) | סיבה: יציאה ממצב שבת — 3 חריגות תוך 20 דקות
+2026-12-26 18:48:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:48:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2035s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-26 18:52:20 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 154s, up_stops=['11'], down_stops=['5']
+2026-12-26 18:52:20 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 18:52:20 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 18:52:20 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 18:52:20 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 2 חריגות טיימינג
+2026-12-26 18:58:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 18:59:00 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 18:59:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 18:59:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 19:02:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 19:09:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 19:09:17 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 515s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 19:12:40 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 19:14:12 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 19:17:45 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 19:28:52 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 19:28:52 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 814s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 19:30:58 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 19:34:57 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 267s, up_stops=['4'], down_stops=[]
+2026-12-26 19:34:57 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 19:34:57 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 100%, ירידה 0%); 1 חריגות טיימינג
+2026-12-26 19:37:13 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 139s, up_stops=[], down_stops=[]
+2026-12-26 19:37:13 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 19:37:13 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 19:37:13 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 19:37:13 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-26 19:49:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 19:49:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 651s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 19:50:42 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 19:50:42 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 21:41:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 21:41:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6653s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 21:48:00 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 327s, up_stops=[], down_stops=['10']
+2026-12-26 21:48:00 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 21:48:00 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 1 חריגות טיימינג
+2026-12-26 21:49:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 114s, up_stops=[], down_stops=[]
+2026-12-26 21:49:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 21:49:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 21:49:47 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 21:49:47 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-26 21:52:14 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 142s, up_stops=[], down_stops=['10']
+2026-12-26 21:52:14 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 21:52:14 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 21:52:14 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 21:52:14 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%)
+2026-12-26 21:52:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 21:55:38 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 21:55:38 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 21:55:38 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-26 22:01:59 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 468s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 22:03:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 22:05:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 22:20:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 22:20:04 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 993s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 22:22:52 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 22:36:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 22:36:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 804s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 22:50:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 22:50:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 845s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 22:53:33 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-26 22:55:24 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-26 23:07:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 23:07:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 962s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 23:11:21 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 105s, up_stops=[], down_stops=[]
+2026-12-26 23:11:21 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-26 23:11:21 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-26 23:31:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 23:31:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1305s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 23:41:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798208460.0 havdalah=1798299120.0
+2026-12-26 23:41:32 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 622s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-26 23:42:00 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-26 23:42:00 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 02:02:59 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 1s
+2026-12-27 02:03:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-27 02:03:01 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-27 02:16:31 [WARNING] shabbat_detector.firebase_client: Elevator stream reconnecting in 2s
+2026-12-27 02:16:33 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevators/A.json
+2026-12-27 02:20:26 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/elevator_configs/A.json
+2026-12-27 02:21:56 [INFO] detector: Config updated remotely (keys=['AUTO_LEARN_CONFIG', 'BOTTOM_FLOOR', 'FLOOR_WAITS', 'SHABBAT_ACTIVE', 'SHABBAT_BREAK_ACTIVE', 'SHABBAT_DETECTOR', 'SHABBAT_MODE', 'STOPPING_FLOORS', 'STOPPING_FLOORS_DOWN', 'STOPPING_FLOORS_UP', 'TIME_PASS_FLOOR', 'TIME_PER_FLOOR', 'TOP_FLOOR', 'VISIBLE_FLOORS', 'secret_key'])
+2026-12-27 02:31:41 [INFO] shabbat_detector.firebase_client: SSE stream connecting: https://nitzaelev-default-rtdb.europe-west1.firebasedatabase.app/settings.json
+2026-12-27 04:55:25 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-27 07:30:27 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 07:30:27 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 28084s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 09:25:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 09:25:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6851s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 09:26:48 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-27 09:46:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 09:46:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1180s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 09:48:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 68s, up_stops=[], down_stops=[]
+2026-12-27 09:48:06 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 09:48:06 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 10:14:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 10:14:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1641s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 10:34:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 10:34:43 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1201s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 10:35:12 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 10:35:12 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 10:41:52 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 339s, up_stops=[], down_stops=[]
+2026-12-27 10:41:52 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 10:41:52 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 10:55:27 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-27 11:16:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 11:16:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2145s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 11:34:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 11:34:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1032s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 11:55:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 11:55:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1282s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 12:43:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 12:43:54 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2848s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 12:46:20 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 93s, up_stops=[], down_stops=[]
+2026-12-27 12:46:20 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 12:46:20 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 12:46:20 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 12:46:20 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 14:11:19 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 14:11:19 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5155s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 14:24:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 14:24:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 788s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 14:26:31 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 81s, up_stops=[], down_stops=[]
+2026-12-27 14:26:31 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 14:26:31 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 14:26:31 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 14:26:31 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 14:35:02 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 420s, up_stops=[], down_stops=[]
+2026-12-27 14:35:02 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 14:35:02 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 14:35:02 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 14:35:02 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 14:35:17 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 14:37:13 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 227s, up_stops=['11'], down_stops=[]
+2026-12-27 14:37:13 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 14:37:13 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 14:37:13 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 14:37:13 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-27 15:30:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 15:30:37 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3174s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 15:33:36 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-27 15:33:36 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 15:33:36 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 15:40:43 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 15:41:31 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 480s, up_stops=[], down_stops=[]
+2026-12-27 15:41:31 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 15:41:31 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 15:47:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 305s, up_stops=[], down_stops=[]
+2026-12-27 15:47:05 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 15:47:05 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 15:47:05 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 15:47:05 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 15:49:43 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 182s, up_stops=['11'], down_stops=[]
+2026-12-27 15:49:43 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 15:49:43 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 15:49:43 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 15:49:43 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-27 15:51:51 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 15:52:38 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 186s, up_stops=[], down_stops=[]
+2026-12-27 15:52:38 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 15:52:38 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 15:52:38 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 15:52:38 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 15:54:24 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 96s, up_stops=[], down_stops=[]
+2026-12-27 15:54:24 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 15:54:24 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 15:54:24 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 15:54:24 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 16:01:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 388s, up_stops=[], down_stops=[]
+2026-12-27 16:01:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 16:01:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 16:01:47 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 16:01:47 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 16:06:09 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 16:07:18 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-27 16:07:18 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 16:07:18 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 16:24:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 16:24:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1057s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 16:28:06 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 101s, up_stops=[], down_stops=['5']
+2026-12-27 16:28:06 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 16:28:06 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 1 חריגות טיימינג
+2026-12-27 16:42:18 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 16:42:18 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 964s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 16:46:57 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 167s, up_stops=[], down_stops=[]
+2026-12-27 16:46:57 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 16:46:57 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 16:46:57 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 16:46:57 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 16:55:28 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-27 17:15:36 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 17:15:36 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1663s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 17:20:47 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 232s, up_stops=[], down_stops=[]
+2026-12-27 17:20:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 17:20:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 17:20:47 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-27 17:20:47 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-27 17:32:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 17:32:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 788s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 18:15:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 18:15:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2528s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 18:39:16 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 18:39:16 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1447s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 18:40:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-27 18:40:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-27 18:48:49 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 505s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 18:49:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 19:05:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 19:05:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 968s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 19:16:41 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 19:16:41 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 580s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 19:24:13 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-27 19:58:34 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 19:58:34 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2087s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-27 20:00:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-27 21:40:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 21:40:42 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6073s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-27 22:55:29 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-27 23:51:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-27 23:51:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7805s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 00:44:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 00:44:32 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3179s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 04:55:30 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-28 06:58:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 06:58:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 22404s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 08:02:32 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 08:02:32 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3810s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 08:58:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 08:58:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3313s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 09:06:11 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-28 09:12:21 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 09:13:05 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-28 09:17:52 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-28 09:34:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 09:34:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1002s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 10:30:58 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 10:30:58 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3354s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 10:33:15 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 10:39:42 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 446s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 10:41:03 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 10:41:04 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 10:44:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 10:55:35 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-28 11:26:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 11:26:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2647s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 11:28:56 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 12:31:46 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 12:31:46 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3885s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 12:39:54 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 13:03:20 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 13:03:20 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1517s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 13:04:48 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 13:11:44 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 386s, up_stops=[], down_stops=[]
+2026-12-28 13:11:44 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 13:11:44 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 13:13:44 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 13:23:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 13:23:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 616s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 13:25:48 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 13:25:48 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 13:41:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 13:41:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1078s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 13:49:00 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 374s, up_stops=[], down_stops=[]
+2026-12-28 13:49:00 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 13:49:00 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 13:58:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 13:58:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 626s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 14:01:38 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 14:01:38 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 14:01:38 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 14:12:29 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 14:12:29 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 766s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 14:14:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 14:44:03 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 14:44:03 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1702s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 14:52:44 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 455s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 14:58:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 14:59:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 360s, up_stops=[], down_stops=[]
+2026-12-28 14:59:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 14:59:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 15:05:18 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-28 15:07:05 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 422s, up_stops=['9'], down_stops=[]
+2026-12-28 15:07:05 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 15:07:05 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 15:07:05 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 15:07:05 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['9']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-28 15:25:40 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 15:25:40 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1083s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 15:29:29 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 15:29:29 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 15:29:29 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 15:31:08 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 128s, up_stops=[], down_stops=['5']
+2026-12-28 15:31:08 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 15:31:08 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 17%); 1 חריגות טיימינג
+2026-12-28 15:40:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 15:41:29 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 595s, up_stops=[], down_stops=[]
+2026-12-28 15:41:29 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 15:41:29 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 15:41:29 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 15:41:29 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 15:49:26 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 383s, up_stops=[], down_stops=[]
+2026-12-28 15:49:26 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 15:49:26 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 15:49:26 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 15:49:26 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 15:57:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 15:57:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 623s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 16:03:34 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 315s, up_stops=[], down_stops=[]
+2026-12-28 16:03:34 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 16:03:34 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 16:03:34 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 16:03:34 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 16:14:37 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 16:14:37 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 689s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 16:17:03 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 16:17:03 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 16:17:03 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 16:18:39 [INFO] shabbat_detector.cycle_analyzer: Cycle recovered (missed TOP-terminal read): 150s, up_stops=['11'], down_stops=[]
+2026-12-28 16:18:39 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 16:18:39 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-28 16:32:07 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 16:32:07 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 764s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 16:33:18 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 16:33:18 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 16:55:36 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-28 17:20:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 17:20:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2849s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 17:23:44 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-28 17:31:28 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 17:31:28 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 581s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 17:35:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 73s, up_stops=[], down_stops=[]
+2026-12-28 17:35:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 17:35:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 18:11:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 18:11:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2094s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 18:12:11 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 18:12:11 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 18:36:33 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 18:36:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1441s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 18:42:21 [WARNING] shabbat_detector.cycle_analyzer: Unexpected: touched opposite terminal again in leg 2
+2026-12-28 18:44:04 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 395s, up_stops=['10', '11'], down_stops=[]
+2026-12-28 18:44:04 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 18:44:04 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['10', '11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 2 חריגות טיימינג
+2026-12-28 18:49:54 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 19:02:05 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 19:02:05 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 708s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 19:05:11 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 73s, up_stops=[], down_stops=[]
+2026-12-28 19:05:11 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 19:05:11 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 19:05:11 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 19:05:12 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 20:00:15 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 20:00:15 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3418s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 20:13:01 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 20:13:01 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 746s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 20:14:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 81s, up_stops=[], down_stops=[]
+2026-12-28 20:14:40 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 20:14:40 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 20:14:40 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 20:14:40 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 20:17:07 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 138s, up_stops=[], down_stops=[]
+2026-12-28 20:17:07 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 20:17:07 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 20:17:07 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-28 20:17:07 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-28 21:05:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 21:05:49 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2949s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 21:30:53 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 21:30:53 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1473s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-28 21:48:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 21:48:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1018s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 21:48:46 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-28 21:48:46 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-28 22:40:26 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-28 22:40:26 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3081s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-28 22:55:37 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-29 00:14:06 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 00:14:06 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5547s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 01:51:42 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 01:51:42 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5812s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 04:55:38 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-29 07:01:56 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 07:01:56 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 18590s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 08:35:45 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 08:35:45 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 5556s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 10:37:10 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 10:37:10 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7282s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 10:43:25 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-29 10:55:39 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-29 11:04:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 11:04:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1250s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 13:35:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 13:35:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 9017s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 13:37:15 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-29 14:41:57 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 14:41:57 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3937s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 14:44:50 [INFO] shabbat_detector.cycle_analyzer: Cycle aborted: returned to BOTTOM without reaching TOP
+2026-12-29 15:37:48 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 15:37:48 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 3289s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 15:39:18 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 68s, up_stops=[], down_stops=[]
+2026-12-29 15:39:18 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 15:39:18 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-29 16:30:30 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 16:30:30 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2896s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 16:33:40 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 78s, up_stops=[], down_stops=[]
+2026-12-29 16:33:40 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-29 16:33:40 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-29 16:33:40 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 16:33:40 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-29 16:40:35 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 506s, up_stops=[], down_stops=['2']
+2026-12-29 16:40:35 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-29 16:40:35 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-29 16:40:35 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 16:40:35 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בירידה: ['2']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-29 16:40:35 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 16:55:41 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-29 17:16:38 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 17:16:38 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2135s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 17:41:31 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 17:41:31 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1475s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 17:42:47 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-29 17:42:47 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-29 18:15:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 18:15:39 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1908s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 18:24:33 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 474s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 18:25:39 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 18:26:18 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 77s, up_stops=[], down_stops=[]
+2026-12-29 18:26:18 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 18:26:18 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-29 18:39:11 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 18:39:11 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 776s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 18:58:23 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 18:58:23 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 1131s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 19:04:41 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 322s, up_stops=['11'], down_stops=[]
+2026-12-29 19:04:41 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-29 19:04:41 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-29 19:04:41 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 19:04:41 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — עצירות לא חוקיות בעלייה: ['11']; כיסוי קומות חלקי (עלייה 0%, ירידה 0%); 1 חריגות טיימינג
+2026-12-29 20:57:49 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 20:57:49 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 6843s - resetting cycle (was in _Phase.LEG_ONE)
+2026-12-29 21:05:22 [INFO] shabbat_detector.cycle_analyzer: Cycle complete: 411s, up_stops=[], down_stops=[]
+2026-12-29 21:05:22 [INFO] shabbat_detector.fsm: [A] DetectorState.NORMAL → DetectorState.CANDIDATE_SHABBAT
+2026-12-29 21:05:22 [INFO] detector: SHABBAT TRANSITION NORMAL -> CANDIDATE_SHABBAT (masked by override=auto, source=schedule) | סיבה: מחזור אפשרי החל — ממתין להשלמה
+2026-12-29 21:05:22 [INFO] shabbat_detector.fsm: [A] DetectorState.CANDIDATE_SHABBAT → DetectorState.NORMAL
+2026-12-29 21:05:22 [INFO] detector: SHABBAT TRANSITION CANDIDATE_SHABBAT -> NORMAL (masked by override=auto, source=schedule) | סיבה: מחזור לא תאם — כיסוי קומות חלקי (עלייה 0%, ירידה 0%)
+2026-12-29 22:55:42 [INFO] shabbat_detector.schedule_windows: Schedule windows refreshed: 2 start(s), 2 end(s) (geo=294071, diaspora=True)
+2026-12-29 23:14:02 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 23:14:02 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 7673s - resetting cycle (was in _Phase.LEG_TWO)
+2026-12-29 23:57:24 [INFO] shabbat_detector.hebcal_gate: Hebcal refreshed: candles=1798813560.0 havdalah=1798904220.0
+2026-12-29 23:57:24 [INFO] shabbat_detector.cycle_analyzer: Elevator idle 2575s - resetting cycle (was in _Phase.LEG_TWO)
